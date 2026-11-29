@@ -17153,8 +17153,96 @@
    "version": "3.78.8",
    "date": "2026-11-26T06:51:35-07:00",
    "author": "Kirna40976"
+  },
+  {
+   "rating": 5,
+   "title": "The Best Banking App",
+   "review": "This app is very useful and reliable..",
+   "version": "3.78.8",
+   "date": "2026-11-27T16:20:25-07:00",
+   "author": "ice man\u00ae\ufe0f"
+  },
+  {
+   "rating": 2,
+   "title": "Please revert back to previous version!",
+   "review": "The new view of transactions is terrible. There is no daily balance which I used to use regularly and the transactions are not grouped by date anymore. Overall a terrible retrograde step. Please switch back to the previous view !",
+   "version": "3.78.8",
+   "date": "2026-11-27T12:50:43-07:00",
+   "author": "DrSiz"
+  },
+  {
+   "rating": 5,
+   "title": "User friendly app",
+   "review": "Easy to do transfers",
+   "version": "3.78.8",
+   "date": "2026-11-27T12:35:12-07:00",
+   "author": "Aspinal1"
+  },
+  {
+   "rating": 5,
+   "title": "Services",
+   "review": "Thank you. Excellent services!",
+   "version": "3.78.8",
+   "date": "2026-11-27T12:20:26-07:00",
+   "author": "olympiacara"
+  },
+  {
+   "rating": 1,
+   "title": "Payment procedure nightmare",
+   "review": "Worst amendment made today the whole point of having hidden accounts is so they are not visible now when you go to pay or transfers all accounts show!  I\u2019m sure I\u2019m not the only customer that disapproves of this new procedure!",
+   "version": "3.78.8",
+   "date": "2026-11-27T09:57:34-07:00",
+   "author": "Customer rant"
+  },
+  {
+   "rating": 5,
+   "title": ".",
+   "review": "Don\u2019t like the way you can\u2019t see all transactions without clicking on the option.",
+   "version": "3.78.8",
+   "date": "2026-11-27T09:31:33-07:00",
+   "author": "Prozaclil"
+  },
+  {
+   "rating": 1,
+   "title": "Latest update issues",
+   "review": "I\u2019m no longer able to login since the last update causing significant stress since it\u2019s also affected logging in online luckily still have a handheld keypad device - very poor experience especially as I\u2019m doing my annual accounts!",
+   "version": "3.78.8",
+   "date": "2026-11-27T09:01:55-07:00",
+   "author": "LooneyTunesLover"
+  },
+  {
+   "rating": 5,
+   "title": "I miss the Calendar view",
+   "review": "The new app is going well, however I do miss the Calendar view which tells me as a weekly paid person which week I have more disposable income",
+   "version": "3.78.8",
+   "date": "2026-11-27T08:51:31-07:00",
+   "author": "Printwalker"
+  },
+  {
+   "rating": 2,
+   "title": "New format",
+   "review": "I get that the format will need updating from time to time but the newest one is poor. When looking at my accounts it provides a net total of funds in/out for the day rather than show what the balance was on previous days which when looking back is helpful.",
+   "version": "3.78.8",
+   "date": "2026-11-27T07:03:42-07:00",
+   "author": "Woodsman Guru"
+  },
+  {
+   "rating": 3,
+   "title": "Regularly transfer to ISA account",
+   "review": "I don\u2019t understand why I can\u2019t set a regular transfer from my main account to ISA account?",
+   "version": "3.78.8",
+   "date": "2026-11-27T06:42:42-07:00",
+   "author": "aricionur"
+  },
+  {
+   "rating": 1,
+   "title": "No good latest update",
+   "review": "Since the latest update, it\u2019s no longer possible to see current balance by date to compare same time as previous months. Instead gives a total of incoming/spend that day which am capable of adding up myself. Please bring back how it used to display, was really useful for budgeting and comparing expenditure to previous months",
+   "version": "3.78.8",
+   "date": "2026-11-21T10:15:27-07:00",
+   "author": "misskellyvictoria"
   }
  ],
- "record_count": 2144,
- "last_fetch_utc": "2026-11-28T15:49:39.678682+00:00"
+ "record_count": 2155,
+ "last_fetch_utc": "2026-11-29T15:51:53.951070+00:00"
 }
