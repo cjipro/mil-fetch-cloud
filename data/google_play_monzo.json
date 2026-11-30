@@ -14577,8 +14577,48 @@
    "reviewCreatedVersion": "8.10.0",
    "at": "2026-11-27T16:29:19",
    "userName": "Mark Vine"
+  },
+  {
+   "rating": 5,
+   "content": "Great app.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.10.0",
+   "at": "2026-11-29T18:04:54",
+   "userName": "David Curtis"
+  },
+  {
+   "rating": 1,
+   "content": "why does it keep switching to my other bank card in the monzo app! my other card has nothing to do with monzo.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.10.0",
+   "at": "2026-11-29T10:56:38",
+   "userName": "Helena Blanks"
+  },
+  {
+   "rating": 1,
+   "content": "The app works fine ,the bank has accepted money from our own account and because we moved it to an international bank decided to freeze our account and money , have provided as much info as possible and they have not responded",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.10.0",
+   "at": "2026-11-29T10:13:23",
+   "userName": "Mechcol"
+  },
+  {
+   "rating": 5,
+   "content": "I like the flexibility",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.10.0",
+   "at": "2026-11-29T09:47:12",
+   "userName": "Karlie M"
+  },
+  {
+   "rating": 4,
+   "content": "Cracking good banking system let's me see all my accounts including pensions and insurance - easy to request or send money - I've had it a month so no fully tested all the features there's a lot - but so far so good \ud83d\udc4d\ud83c\udffb \u270c\ud83c\udffb",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.10.0",
+   "at": "2026-11-28T16:15:51",
+   "userName": "M Golightly"
   }
  ],
- "record_count": 1822,
- "last_fetch_utc": "2026-11-29T15:51:51.726743+00:00"
+ "record_count": 1827,
+ "last_fetch_utc": "2026-11-30T19:43:37.771132+00:00"
 }
