@@ -14657,8 +14657,72 @@
    "reviewCreatedVersion": "8.10.0",
    "at": "2026-11-30T03:24:49",
    "userName": "Dmytro Rohov"
+  },
+  {
+   "rating": 1,
+   "content": "only interested in protecting their own team and don't care about the customer or their money",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.11.0",
+   "at": "2026-12-02T07:18:56",
+   "userName": "Sean McBrien"
+  },
+  {
+   "rating": 4,
+   "content": "best UK smartbank",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.10.0",
+   "at": "2026-12-01T21:52:55",
+   "userName": "Femi Adetayo"
+  },
+  {
+   "rating": 5,
+   "content": "Fast service",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.9.0",
+   "at": "2026-12-01T21:04:24",
+   "userName": "Ria Butcher"
+  },
+  {
+   "rating": 5,
+   "content": "monzo is brilliant it shows you what ur spending,pots to save,what bills are left to pay each month,it is so much easier to manage your money when you bank shows you whats in and out and due yo go out,I totally love it",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.11.0",
+   "at": "2026-12-01T17:07:15",
+   "userName": "Nicola Lynch"
+  },
+  {
+   "rating": 1,
+   "content": "Very rude customer care agent on chat, and all the replies are generic ones that I would get from a bot. I was talking to a human though but the least helpful customer service from this mobile bank. The app is okay but when it comes to banking, it's a disaster. Avoid if possible.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.11.0",
+   "at": "2026-12-01T17:00:59",
+   "userName": "Geo Baby"
+  },
+  {
+   "rating": 5,
+   "content": "This probably been the best bank I have ever been with a recommended highly",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.10.0",
+   "at": "2026-12-01T16:37:58",
+   "userName": "Steve Burch"
+  },
+  {
+   "rating": 5,
+   "content": "Great..",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.11.0",
+   "at": "2026-12-01T16:34:12",
+   "userName": "ABDULATEF"
+  },
+  {
+   "rating": 5,
+   "content": "excellent service really fast to open and great app so thankyou monzo",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.11.0",
+   "at": "2026-12-01T16:33:23",
+   "userName": "Leighton Ritchie"
   }
  ],
- "record_count": 1832,
- "last_fetch_utc": "2026-12-02T03:33:44.087372+00:00"
+ "record_count": 1840,
+ "last_fetch_utc": "2026-12-03T08:15:35.430996+00:00"
 }
