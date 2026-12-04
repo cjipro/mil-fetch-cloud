@@ -14721,8 +14721,32 @@
    "reviewCreatedVersion": "8.11.0",
    "at": "2026-12-01T16:33:23",
    "userName": "Leighton Ritchie"
+  },
+  {
+   "rating": 5,
+   "content": "Best Bank I've used",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.11.0",
+   "at": "2026-12-03T11:44:56",
+   "userName": "Chris Egbuchu"
+  },
+  {
+   "rating": 1,
+   "content": "having payment issues once again. now payments are flagged as crypto related. never deposit more than 5k into your Monzo account, they are not set up to handle such vast amounts of money, never not had issues",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.10.0",
+   "at": "2026-12-03T10:22:51",
+   "userName": "Robert Laimer"
+  },
+  {
+   "rating": 5,
+   "content": "Great app, fantastic bank cant complain",
+   "thumbsUpCount": 1,
+   "reviewCreatedVersion": "8.11.0",
+   "at": "2026-12-02T16:11:54",
+   "userName": "Angela Read"
   }
  ],
- "record_count": 1840,
- "last_fetch_utc": "2026-12-03T08:15:35.430996+00:00"
+ "record_count": 1843,
+ "last_fetch_utc": "2026-12-04T15:21:10.053468+00:00"
 }

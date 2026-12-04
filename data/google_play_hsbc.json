@@ -16033,8 +16033,112 @@
    "reviewCreatedVersion": "3.76.30",
    "at": "2026-12-01T04:30:30",
    "userName": "YASIR AHMED"
+  },
+  {
+   "rating": 4,
+   "content": "it works just as it is supposed to you can add accounts and transfer between them but you can't customise and pin often used accounts to the top like it says but otherwise runs smoothly",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.76.30",
+   "at": "2026-12-03T15:13:02",
+   "userName": "Maia Lakin"
+  },
+  {
+   "rating": 1,
+   "content": "wouldn't set up payee",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.76.0",
+   "at": "2026-12-03T15:02:28",
+   "userName": "Lyndon Harland"
+  },
+  {
+   "rating": 5,
+   "content": "Excellent app, I love the new dark theme.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-03T14:19:33",
+   "userName": "Stephen Calder"
+  },
+  {
+   "rating": 4,
+   "content": "good app, but loses a star due to the app notifications no longer working with any android operating system I try, old or new.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.76.30",
+   "at": "2026-12-03T14:15:48",
+   "userName": "Sam Otero"
+  },
+  {
+   "rating": 5,
+   "content": "Very helpful.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.76.30",
+   "at": "2026-12-03T13:32:23",
+   "userName": "L Lb"
+  },
+  {
+   "rating": 5,
+   "content": "Stable service, though their savings interest could be more competitive.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.76.30",
+   "at": "2026-12-03T12:54:44",
+   "userName": "Jeff Rutherford"
+  },
+  {
+   "rating": 5,
+   "content": "always easy to follow and clear instructions",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.76.30",
+   "at": "2026-12-03T11:45:56",
+   "userName": "Gerry"
+  },
+  {
+   "rating": 1,
+   "content": "My transaction notifications have suddenly stopped which is really inconvenient. I've done everything possible to solve the problem but still not working. I have a Samsung S22",
+   "thumbsUpCount": 154,
+   "reviewCreatedVersion": "3.76.30",
+   "at": "2026-12-03T09:24:00",
+   "userName": "sooby641"
+  },
+  {
+   "rating": 5,
+   "content": "Quick and easy to make a payment",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.76.30",
+   "at": "2026-12-03T09:19:57",
+   "userName": "Marian Corfield"
+  },
+  {
+   "rating": 5,
+   "content": "Excellent service",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.76.30",
+   "at": "2026-12-02T22:13:58",
+   "userName": "A Google user"
+  },
+  {
+   "rating": 2,
+   "content": "After latest update can no longer select a future date for a payment: only today's date is shown. Tried Chat to discuss but that only seems to handle simple queries.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.76.30",
+   "at": "2026-12-02T18:58:03",
+   "userName": "Hywel Jones"
+  },
+  {
+   "rating": 5,
+   "content": "very easy and reliable",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.76.30",
+   "at": "2026-12-02T16:04:05",
+   "userName": "Robert Pardoe"
+  },
+  {
+   "rating": 5,
+   "content": "I like it",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.76.30",
+   "at": "2026-12-02T11:55:08",
+   "userName": "SamuEl Ramotonto"
   }
  ],
- "record_count": 2004,
- "last_fetch_utc": "2026-12-03T08:15:34.016370+00:00"
+ "record_count": 2017,
+ "last_fetch_utc": "2026-12-04T15:21:08.073574+00:00"
 }
