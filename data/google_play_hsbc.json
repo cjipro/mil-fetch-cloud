@@ -16137,8 +16137,88 @@
    "reviewCreatedVersion": "3.76.30",
    "at": "2026-12-02T11:55:08",
    "userName": "SamuEl Ramotonto"
+  },
+  {
+   "rating": 1,
+   "content": "Refuses to work because I have HeliBoard installed. HELLO! It is an open source keyboard which is more secure than Gboard. And now what it refuses to work in a private space as well, I can't use the app at all. How ridiculous!",
+   "thumbsUpCount": 1,
+   "reviewCreatedVersion": "3.76.30",
+   "at": "2026-12-04T15:09:00",
+   "userName": "Olivia Chernomorets"
+  },
+  {
+   "rating": 5,
+   "content": "excellent service",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-04T14:42:06",
+   "userName": "john kenny"
+  },
+  {
+   "rating": 5,
+   "content": "Finally, a dark mode on Android. Thank God. Now, the only thing I think there's room for improvement is adding icons like some of the newer online banks have for shops. The icon next to each transaction would be nice.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.76.30",
+   "at": "2026-12-04T14:29:53",
+   "userName": "Kamal Hasan"
+  },
+  {
+   "rating": 5,
+   "content": "amazing to control your money and so easy to do",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.76.30",
+   "at": "2026-12-04T08:20:01",
+   "userName": "Zac Carr"
+  },
+  {
+   "rating": 3,
+   "content": "could be better its so dull",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.76.30",
+   "at": "2026-12-04T01:58:30",
+   "userName": "rob coates"
+  },
+  {
+   "rating": 5,
+   "content": "very reliable app, very good usage. very good app to use. trustworthy.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.76.30",
+   "at": "2026-12-03T23:07:03",
+   "userName": "Mason"
+  },
+  {
+   "rating": 3,
+   "content": "When a contactless payment triggers a routine security PIN check ('Contactless limit reached'), the declined attempt now stays pinned at the top of my feed for 7 full days even after I immediately pay using my PIN. It's off-putting seeing it every time I log on, and hiding it only lasts one session before it comes back. Please add a way to permanently dismiss routine contactless declines or clear them once the PIN payment succeeds. Each time I see it, I think it's something new!",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.76.30",
+   "at": "2026-12-03T21:35:30",
+   "userName": "Julie Farrow"
+  },
+  {
+   "rating": 4,
+   "content": "it gets the job done \ud83d\udc4d\u2705",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.76.30",
+   "at": "2026-12-03T19:14:31",
+   "userName": "Filip T"
+  },
+  {
+   "rating": 5,
+   "content": "Brilliant new update introducing dark mode. Well done",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-03T18:25:11",
+   "userName": "Andy"
+  },
+  {
+   "rating": 1,
+   "content": "This app is not secure. It does not close when you leave the app. One can still catch a glimpse of the balance when you open the app after hours of inactivity. Like some reviews, I concur that this is the worst app from the other bank apps I have used. For such an established bank, it is quite disappointing.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.76.30",
+   "at": "2026-12-03T17:35:04",
+   "userName": "Oreva Akpovi"
   }
  ],
- "record_count": 2017,
- "last_fetch_utc": "2026-12-04T15:21:08.073574+00:00"
+ "record_count": 2027,
+ "last_fetch_utc": "2026-12-05T15:55:58.396995+00:00"
 }

@@ -16281,8 +16281,80 @@
    "reviewCreatedVersion": "07.72.0000.46402.0",
    "at": "2026-12-02T10:44:44",
    "userName": "Jack Good"
+  },
+  {
+   "rating": 5,
+   "content": "resetting my online account to a new phone was very straight forward.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49050.0",
+   "at": "2026-12-04T13:44:07",
+   "userName": "richard docketty"
+  },
+  {
+   "rating": 2,
+   "content": "Great UI but NO compatibility with Samsung Wallet, so that I can add Lloyd's cards to make payments via Samsung Phone \ud83d\udcf1 and Samsung Watch \u231a\ufe0f \ud83d\ude2d\ud83d\ude2d\ud83d\ude2d\ud83d\ude2d\ud83d\ude2d",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49050.0",
+   "at": "2026-12-04T12:26:59",
+   "userName": "Naturals Today"
+  },
+  {
+   "rating": 5,
+   "content": "very efficient and speedy",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49050.0",
+   "at": "2026-12-04T10:00:13",
+   "userName": "Roz Neal"
+  },
+  {
+   "rating": 5,
+   "content": "Great app, great service, good security",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49050.0",
+   "at": "2026-12-04T09:24:26",
+   "userName": "William Towse"
+  },
+  {
+   "rating": 1,
+   "content": "does nothing for me",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49050.0",
+   "at": "2026-12-04T07:41:19",
+   "userName": "Beryl O'Neill"
+  },
+  {
+   "rating": 5,
+   "content": "very good",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49050.0",
+   "at": "2026-12-04T07:13:40",
+   "userName": "Fran Balsdon"
+  },
+  {
+   "rating": 1,
+   "content": "It needs a selfie to unlock card CV details, why?! Fingerprint is good enough, selfie is for confirming ID, not something basic like seeing my card details.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-03T20:05:17",
+   "userName": "John"
+  },
+  {
+   "rating": 5,
+   "content": "brilliant bank",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.32.0000.11.0",
+   "at": "2026-12-03T19:34:22",
+   "userName": "Ruth Collier"
+  },
+  {
+   "rating": 3,
+   "content": "Not really had a chance to use it yet, since I've just opened an account, but looks OK I guess.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.72.0000.46402.0",
+   "at": "2026-12-03T18:17:32",
+   "userName": "Kristian Roberts"
   }
  ],
- "record_count": 2035,
- "last_fetch_utc": "2026-12-04T15:21:04.142936+00:00"
+ "record_count": 2044,
+ "last_fetch_utc": "2026-12-05T15:55:54.523907+00:00"
 }
