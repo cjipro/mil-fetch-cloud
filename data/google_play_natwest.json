@@ -16353,8 +16353,40 @@
    "reviewCreatedVersion": "07.72.0000.46402.0",
    "at": "2026-12-03T18:17:32",
    "userName": "Kristian Roberts"
+  },
+  {
+   "rating": 5,
+   "content": "great bank!",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49050.0",
+   "at": "2026-12-05T09:25:55",
+   "userName": "Allister McManus"
+  },
+  {
+   "rating": 4,
+   "content": "good",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.72.0000.46402.0",
+   "at": "2026-12-05T06:16:25",
+   "userName": "Waqas Saeed"
+  },
+  {
+   "rating": 1,
+   "content": "absolute nightmare to setup! Worst banking app I've ever used! so fragmented, if you have to deviate to another app to get password etc the setup process has to be started from scratch!",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49050.0",
+   "at": "2026-12-05T01:26:12",
+   "userName": "Mark Doe"
+  },
+  {
+   "rating": 1,
+   "content": "Keeps crashing. Repeatedly unibstalling it and downloading it",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49050.0",
+   "at": "2026-12-04T17:15:47",
+   "userName": "HASSAN VAIZIE"
   }
  ],
- "record_count": 2044,
- "last_fetch_utc": "2026-12-05T15:55:54.523907+00:00"
+ "record_count": 2048,
+ "last_fetch_utc": "2026-12-06T15:57:34.784312+00:00"
 }

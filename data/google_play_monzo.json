@@ -14841,8 +14841,56 @@
    "reviewCreatedVersion": "8.11.0",
    "at": "2026-12-03T16:19:43",
    "userName": "Maryam Mohammed"
+  },
+  {
+   "rating": 5,
+   "content": "Best current account in Ireland",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.11.0",
+   "at": "2026-12-05T11:58:58",
+   "userName": "Andrei Francu"
+  },
+  {
+   "rating": 5,
+   "content": "Very happy with Monzo. I've made it my main bank account. I love the fact I can use the card abroad without extra charges. The ability of setting payments from the pots makes managing my finances so much easier.",
+   "thumbsUpCount": 1,
+   "reviewCreatedVersion": "8.11.0",
+   "at": "2026-12-05T11:26:17",
+   "userName": "K G"
+  },
+  {
+   "rating": 5,
+   "content": "nice",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-04T22:26:32",
+   "userName": "Altonjames Decena"
+  },
+  {
+   "rating": 5,
+   "content": "update app",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-04T21:07:52",
+   "userName": "Waqar Hussain"
+  },
+  {
+   "rating": 1,
+   "content": "so bad bank account",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.11.0",
+   "at": "2026-12-04T21:01:46",
+   "userName": "Mohammed Alkhalil"
+  },
+  {
+   "rating": 5,
+   "content": "love it",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.11.0",
+   "at": "2026-12-04T19:22:32",
+   "userName": "Akio"
   }
  ],
- "record_count": 1855,
- "last_fetch_utc": "2026-12-05T15:56:00.336556+00:00"
+ "record_count": 1861,
+ "last_fetch_utc": "2026-12-06T15:57:39.483693+00:00"
 }

@@ -30137,8 +30137,80 @@
    "reviewCreatedVersion": "8.30.2",
    "at": "2026-12-03T17:06:04",
    "userName": "Mr Michu"
+  },
+  {
+   "rating": 3,
+   "content": "faulty and unusable",
+   "thumbsUpCount": 1,
+   "reviewCreatedVersion": "8.30.2",
+   "at": "2026-12-05T11:20:28",
+   "userName": "John Brook"
+  },
+  {
+   "rating": 1,
+   "content": "Since upgrading this app its been absolutely shocking. It often has features that dont work, balances not available to view, making simple transfers and payments dont work properly or switches from one account to another. layout when viewing transactions doesn't allow you to view balances before or after as it previously did. Previously on barclaycard transactions you could view the cut off which made it easier to keep an eye on account. Generally the worst upgrade.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.30.2",
+   "at": "2026-12-05T11:05:07",
+   "userName": "Shen Read"
+  },
+  {
+   "rating": 2,
+   "content": "temporarily glitches saying not responding",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.30.2",
+   "at": "2026-12-05T10:29:52",
+   "userName": "Jessica Gorvin"
+  },
+  {
+   "rating": 1,
+   "content": "Since the last update (august time) it crashes all the time, on open, on login password, when I try to look at my accounts, when I try and make a transfer, took 19 attempts to get a code via the \"pinsentry\" and it still crashed on the \"respond\". Someone in the office has the same issue since the last update too. AVOID update: been 4 months and still crashes 10 times when your trying to do anything",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-05T09:17:23",
+   "userName": "Tim Beaumont (Montehasspoken)"
+  },
+  {
+   "rating": 5,
+   "content": "Banking how I like it!",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.30.2",
+   "at": "2026-12-05T00:29:34",
+   "userName": "Niff Niff"
+  },
+  {
+   "rating": 5,
+   "content": "great service \ud83d\udc4f",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.30.2",
+   "at": "2026-12-04T23:21:45",
+   "userName": "Desmond Greaves"
+  },
+  {
+   "rating": 5,
+   "content": "updated app",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-04T21:08:29",
+   "userName": "Waqar Hussain"
+  },
+  {
+   "rating": 1,
+   "content": "where have the payments gone??? doesn't show you when they have cleared. ever since the last update. work fine before why mess about with it?? today is missing pending payment please sort it out!!",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-04T20:48:51",
+   "userName": "Mark Tanner"
+  },
+  {
+   "rating": 5,
+   "content": "good",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.30.2",
+   "at": "2026-12-04T18:46:47",
+   "userName": "Stefan Durlescu"
   }
  ],
- "record_count": 3767,
- "last_fetch_utc": "2026-12-05T15:56:04.448159+00:00"
+ "record_count": 3776,
+ "last_fetch_utc": "2026-12-06T15:57:42.930735+00:00"
 }
