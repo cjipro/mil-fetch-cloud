@@ -30209,8 +30209,64 @@
    "reviewCreatedVersion": "8.30.2",
    "at": "2026-12-04T18:46:47",
    "userName": "Stefan Durlescu"
+  },
+  {
+   "rating": 4,
+   "content": "easy app to use and reliable.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.30.2",
+   "at": "2026-12-06T13:58:21",
+   "userName": "Laurence Hanson"
+  },
+  {
+   "rating": 1,
+   "content": "Doesn't work. Bug reported 21st Nov. Not fixed as of 6th Dec.",
+   "thumbsUpCount": 1,
+   "reviewCreatedVersion": "8.30.2",
+   "at": "2026-12-06T12:42:53",
+   "userName": "Paul Russell"
+  },
+  {
+   "rating": 1,
+   "content": "latest update does not show daily balance. i have always been able to track through the transaction history and marry up to my account balance. knowing what is included and what isn't. For some strange reason the powers that be at Barclays have decided to remove this and now I may have to move all my transactions to my First Direct account which does maintain fault balance information",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-06T12:22:34",
+   "userName": "Richard Fuller"
+  },
+  {
+   "rating": 1,
+   "content": "Absolutely unuseable app does not load and has been unstable for months. Is this AI code? I have been patient but it has got to the point where I can't even load my account. Frankly it makes you consider taking your business elsewhere. The app problems are only effecting Barclays.",
+   "thumbsUpCount": 1,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-06T10:47:45",
+   "userName": "N B"
+  },
+  {
+   "rating": 1,
+   "content": "UPDATE: New update has ruined the app. No daily balance on transactions after purchases. Without seeing the daily aculmative balance after transactions I can't budget.",
+   "thumbsUpCount": 10,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-05T22:41:59",
+   "userName": "JennyVos"
+  },
+  {
+   "rating": 2,
+   "content": "New UI is rubbish. It's evident they haven't fully tested it before launch as it is now a mess and verging on being unreasonable on my system settings. You now can't even what your account balance were at previous dates which makes it very difficult if you want to reconcile your accounts over a period of time. Also reordering accounts is now very janky after the new update decided to completely change the order of my accounts.",
+   "thumbsUpCount": 1,
+   "reviewCreatedVersion": "8.30.2",
+   "at": "2026-12-05T19:14:35",
+   "userName": "Nathan Swatton"
+  },
+  {
+   "rating": 1,
+   "content": "Genuinely the worst app I've ever had the displeasure of using. So much so that despite only just getting my CC today, I'm thinking of closing the account because I'm trying to spend online and the notifications to verify my purchases through the app arent working. Neither is the pin sentry. Absolute garbage. Rather just go back to my old provider at this rate.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.30.2",
+   "at": "2026-12-05T18:50:33",
+   "userName": "Jo"
   }
  ],
- "record_count": 3776,
- "last_fetch_utc": "2026-12-06T15:57:42.930735+00:00"
+ "record_count": 3783,
+ "last_fetch_utc": "2026-12-07T20:12:54.506490+00:00"
 }

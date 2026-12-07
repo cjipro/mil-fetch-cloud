@@ -14889,8 +14889,48 @@
    "reviewCreatedVersion": "8.11.0",
    "at": "2026-12-04T19:22:32",
    "userName": "Akio"
+  },
+  {
+   "rating": 5,
+   "content": "very helpful. thank you very much",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.12.0",
+   "at": "2026-12-06T10:39:44",
+   "userName": "Mehernosh Pajnigar"
+  },
+  {
+   "rating": 5,
+   "content": "fantastic app",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.11.0",
+   "at": "2026-12-06T00:34:20",
+   "userName": "Chris Fay"
+  },
+  {
+   "rating": 1,
+   "content": "absolute shocking customer service told you will receive a sign up rewards with deposit and spend and then your told oh no not everybody gets the rewards absolute scam",
+   "thumbsUpCount": 1,
+   "reviewCreatedVersion": "8.11.0",
+   "at": "2026-12-05T22:24:10",
+   "userName": "Raggs 101"
+  },
+  {
+   "rating": 5,
+   "content": "liked it loved it telling everyone",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.5.0",
+   "at": "2026-11-03T16:01:42",
+   "userName": "John Green (maddforit)"
+  },
+  {
+   "rating": 5,
+   "content": "it has many options of saving and it's easy to open an account with monzo, you can easily solve many issues pertaining your banking problems",
+   "thumbsUpCount": 1,
+   "reviewCreatedVersion": "8.7.0",
+   "at": "2026-11-03T07:19:28",
+   "userName": "Gabriel"
   }
  ],
- "record_count": 1861,
- "last_fetch_utc": "2026-12-06T15:57:39.483693+00:00"
+ "record_count": 1866,
+ "last_fetch_utc": "2026-12-07T20:12:51.370979+00:00"
 }

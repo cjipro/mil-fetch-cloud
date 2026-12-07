@@ -16297,8 +16297,80 @@
    "reviewCreatedVersion": "3.77.0",
    "at": "2026-12-04T21:46:43",
    "userName": "dave blair"
+  },
+  {
+   "rating": 5,
+   "content": "exellent",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.75.4",
+   "at": "2026-12-06T14:20:42",
+   "userName": "Punjab Singh (Punjabsingh31)"
+  },
+  {
+   "rating": 5,
+   "content": "Excellent Service online facilities work well for me and are Instant",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.76.30",
+   "at": "2026-12-06T12:26:02",
+   "userName": "Michael Hayes"
+  },
+  {
+   "rating": 5,
+   "content": "Brilliant",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-06T12:20:51",
+   "userName": "Andrew Gadbury"
+  },
+  {
+   "rating": 3,
+   "content": "Even I managed to figure out how to use this app and I'm usually rubbish at this sort of thing.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.74.31",
+   "at": "2026-12-06T11:20:48",
+   "userName": "Alison de Paula Barbosa"
+  },
+  {
+   "rating": 1,
+   "content": "doesn't work after the update",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.76.30",
+   "at": "2026-12-06T10:27:37",
+   "userName": "Jasmine Bush"
+  },
+  {
+   "rating": 5,
+   "content": "easy to use and very excellent for daily use",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.76.30",
+   "at": "2026-12-06T08:14:17",
+   "userName": "Rana Waqas"
+  },
+  {
+   "rating": 1,
+   "content": "Push notifications are broken. They dont work reliably. I get notifications when money goes out, but I never get notifications when I receive money. This is such a basic and important requirement for any Banking app. Please fix it as soon as possible. I have Samsung phone.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.76.30",
+   "at": "2026-12-06T01:08:22",
+   "userName": "Rahul Joshi"
+  },
+  {
+   "rating": 5,
+   "content": "went into the local head branch in Walsall and they helped me reopen my internet banking account ,they were very helpful so much I thought about giving them a hug anyway ,I'm thoroughly Happy with the service from the staff",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.76.30",
+   "at": "2026-12-05T19:56:01",
+   "userName": "Marc Murrell"
+  },
+  {
+   "rating": 1,
+   "content": "It keeps getting more cluttered with each update with more pop ups and windows pushing products.",
+   "thumbsUpCount": 4,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-05T18:45:25",
+   "userName": "D PBH"
   }
  ],
- "record_count": 2037,
- "last_fetch_utc": "2026-12-06T15:57:37.895681+00:00"
+ "record_count": 2046,
+ "last_fetch_utc": "2026-12-07T20:12:49.760201+00:00"
 }

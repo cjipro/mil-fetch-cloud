@@ -16385,8 +16385,72 @@
    "reviewCreatedVersion": "07.73.0000.49050.0",
    "at": "2026-12-04T17:15:47",
    "userName": "HASSAN VAIZIE"
+  },
+  {
+   "rating": 5,
+   "content": "nice, flawless and easy",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49050.0",
+   "at": "2026-12-06T18:46:13",
+   "userName": "Manahil Inaya Amber"
+  },
+  {
+   "rating": 5,
+   "content": "Brilliant app. so easy to use.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49050.0",
+   "at": "2026-12-06T12:18:10",
+   "userName": "Jay Jones"
+  },
+  {
+   "rating": 4,
+   "content": "useful app",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49050.0",
+   "at": "2026-12-06T06:55:12",
+   "userName": "arthur keighley"
+  },
+  {
+   "rating": 2,
+   "content": "it's a pretty good, usable banking app until it corners you into using Cora. At which point you will never advance your query or resolve your problem. In my case I can't pay them \u00a3300 to avoid accruing interest because I can't see my 16 digit card number (or pay them normally bc first direct and hsbc aren't supported by their \"payit\" software). Cora can be gradually induced to recommend I find this number by logging into their browser service, by using my 16 digit card number.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49050.0",
+   "at": "2026-12-05T21:22:21",
+   "userName": "Nicholas Lyddon"
+  },
+  {
+   "rating": 5,
+   "content": "easy to use the app, no problems. very happy.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49050.0",
+   "at": "2026-12-05T19:45:29",
+   "userName": "Gillian Williams"
+  },
+  {
+   "rating": 5,
+   "content": "Great card \ud83d\udc4d",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49050.0",
+   "at": "2026-12-05T18:16:17",
+   "userName": "john guest"
+  },
+  {
+   "rating": 4,
+   "content": "it's a bank, nothing else to say...",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.69.0000.36742.0",
+   "at": "2026-12-05T17:08:14",
+   "userName": "Daisy Fisken"
+  },
+  {
+   "rating": 1,
+   "content": "Hate this app but I have to use it once a year for managing the mortgage post of my tax return. Every year I end up having to reset the passwords and for some reason I need 3 separate passwords.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49050.0",
+   "at": "2026-12-05T16:11:42",
+   "userName": "Will Holmes"
   }
  ],
- "record_count": 2048,
- "last_fetch_utc": "2026-12-06T15:57:34.784312+00:00"
+ "record_count": 2056,
+ "last_fetch_utc": "2026-12-07T20:12:45.994593+00:00"
 }
