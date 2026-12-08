@@ -14929,8 +14929,88 @@
    "reviewCreatedVersion": "8.7.0",
    "at": "2026-11-03T07:19:28",
    "userName": "Gabriel"
+  },
+  {
+   "rating": 5,
+   "content": "Best bank ever",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.11.0",
+   "at": "2026-12-07T17:29:08",
+   "userName": "Stephen Clark"
+  },
+  {
+   "rating": 3,
+   "content": "Such a good bank, early sub, options to expand and explore, app easy to use, confirmation alerts.. there's trust but could offer sole banking solutions, bespoke services.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.11.0",
+   "at": "2026-12-07T17:27:31",
+   "userName": "Rebecca \u201cdarling baker\u201d baker"
+  },
+  {
+   "rating": 1,
+   "content": "more expensive with YouTube lite and now removing cashback. it's gone to the dogs.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.11.0",
+   "at": "2026-12-07T17:15:58",
+   "userName": "Rob"
+  },
+  {
+   "rating": 1,
+   "content": "since opening the account they kept pestering me and questioning me about my status to the point they basically decided to close my account with no further discussion and no apparent reason. worst bank service and I highly recommend you avoid!",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-07T16:14:45",
+   "userName": "Omar ElShahry"
+  },
+  {
+   "rating": 5,
+   "content": "The customer service from Monzo is consistently superb. I'm a very happy customer indeed.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.12.0",
+   "at": "2026-12-07T16:05:53",
+   "userName": "Nathan Caplan"
+  },
+  {
+   "rating": 1,
+   "content": "Do not open a very poor, unprofessional bank account and stupid customer services.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-07T15:58:13",
+   "userName": "\u0639\u0628\u062f\u0627\u0644\u0628\u0627\u0642\u064a \u0627\u062d\u0645\u062f"
+  },
+  {
+   "rating": 1,
+   "content": "Cant download new monzo app and now ca t log in",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.4.0",
+   "at": "2026-12-07T12:53:39",
+   "userName": "Angus Smith"
+  },
+  {
+   "rating": 5,
+   "content": "Had to update my previous review. App is far more reliable and I'm able to do most things I need very easily. It's one of the best banking services going. Great work!",
+   "thumbsUpCount": 9,
+   "reviewCreatedVersion": "8.11.0",
+   "at": "2026-12-07T10:27:51",
+   "userName": "Tom"
+  },
+  {
+   "rating": 1,
+   "content": "Can't see my account",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.4.0",
+   "at": "2026-12-07T08:03:57",
+   "userName": "Noel Hammond"
+  },
+  {
+   "rating": 5,
+   "content": "They have kept it simple to use,",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.11.0",
+   "at": "2026-12-07T03:20:51",
+   "userName": "Keith Stone"
   }
  ],
- "record_count": 1866,
- "last_fetch_utc": "2026-12-07T20:12:51.370979+00:00"
+ "record_count": 1876,
+ "last_fetch_utc": "2026-12-08T19:04:16.770873+00:00"
 }
