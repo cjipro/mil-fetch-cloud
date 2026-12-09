@@ -15009,8 +15009,32 @@
    "reviewCreatedVersion": "8.11.0",
    "at": "2026-12-07T03:20:51",
    "userName": "Keith Stone"
+  },
+  {
+   "rating": 5,
+   "content": "thanks for all your help and advice, I'm just awaiting\u02bb my new card to arriv\u00e8",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.12.0",
+   "at": "2026-12-08T19:19:08",
+   "userName": "Susan Anderson"
+  },
+  {
+   "rating": 5,
+   "content": "easy to use; appealing layout; quick response to questions",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.11.0",
+   "at": "2026-12-07T23:52:20",
+   "userName": "Jennifer Rackstraw"
+  },
+  {
+   "rating": 5,
+   "content": "love monzo its brilliant",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-07T20:55:05",
+   "userName": "Louise OBrien"
   }
  ],
- "record_count": 1876,
- "last_fetch_utc": "2026-12-08T19:04:16.770873+00:00"
+ "record_count": 1879,
+ "last_fetch_utc": "2026-12-09T21:43:31.003587+00:00"
 }

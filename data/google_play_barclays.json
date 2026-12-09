@@ -30425,8 +30425,128 @@
    "reviewCreatedVersion": "8.30.2",
    "at": "2026-12-06T21:27:32",
    "userName": "Eric Wilson"
+  },
+  {
+   "rating": 5,
+   "content": "easy to use app",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-08T19:33:00",
+   "userName": "JEFF PUNCHARD"
+  },
+  {
+   "rating": 5,
+   "content": "easiest bank account I've ever used",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-08T19:11:18",
+   "userName": "daniel thomson"
+  },
+  {
+   "rating": 1,
+   "content": "Recently awful loggin in loading cannot log in constant saying cannot load. Have done all updates etc usual bits and bobs still doesn't load very intermittent.",
+   "thumbsUpCount": 1,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-08T18:24:31",
+   "userName": "nicola neame"
+  },
+  {
+   "rating": 5,
+   "content": "Excellent service.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.30.2",
+   "at": "2026-12-08T15:12:37",
+   "userName": "Mark Barnett"
+  },
+  {
+   "rating": 5,
+   "content": "banging never fails me",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.30.2",
+   "at": "2026-12-08T14:25:41",
+   "userName": "Olivia Nalty"
+  },
+  {
+   "rating": 3,
+   "content": "The updated app is a backward step in many ways, most importantly is that it no longer shows daily balances. This is very important for bank which presumably wants to promote good money management! Please return this function quickly...",
+   "thumbsUpCount": 1,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-08T10:37:04",
+   "userName": "Gary"
+  },
+  {
+   "rating": 1,
+   "content": "constantly crashing while loading, clearing the cache and rebooting required every week",
+   "thumbsUpCount": 1,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-08T10:18:56",
+   "userName": "escape amazon"
+  },
+  {
+   "rating": 4,
+   "content": "very useful app, and now the names of the accounts are on it helps a lot",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-08T08:59:16",
+   "userName": "Rew match"
+  },
+  {
+   "rating": 1,
+   "content": "I had just painful experience in the last year with Barclays. The chat does not have answers and right options and to speak with a human is mission impossible. I got a text they decided to change my bank card. The replacement card never received and they blocked my card. I am without my money before Christmas. On the chat there is no option for what happened and no option to ask a human. I had many problems this year with Barclays and I am not sure I want to stay with that \"quality\" .",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-08T07:42:56",
+   "userName": "\u00c1gnes Pelle"
+  },
+  {
+   "rating": 5,
+   "content": "Great app reliable",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.27.3",
+   "at": "2026-12-08T01:46:21",
+   "userName": "Rebecca Bonner"
+  },
+  {
+   "rating": 4,
+   "content": "Will be better with dark mode",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-07T23:55:48",
+   "userName": "Elliott Gray"
+  },
+  {
+   "rating": 5,
+   "content": "easy to use",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-07T23:54:03",
+   "userName": "awet yemane"
+  },
+  {
+   "rating": 1,
+   "content": "The new UI is a massive step backwards and is a poor clone of the Lloyds app. My biggest gripe is the removal of useful information. In the old UI I could see my balance at the end of each day in my transaction history at a glance. Now I must click on each transaction. I dont care about my spend yesterday, I want to know my remaining balance. The UI has a lot of whitespace which makes it feel very vibe-coded in a bad way. I don't see any new features of value compared to the loss in capability.",
+   "thumbsUpCount": 2,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-07T23:29:13",
+   "userName": "A Google user"
+  },
+  {
+   "rating": 3,
+   "content": "could you please provide a balance forcast",
+   "thumbsUpCount": 2,
+   "reviewCreatedVersion": "8.30.2",
+   "at": "2026-12-07T21:09:43",
+   "userName": "Gopi Krishna Potluri"
+  },
+  {
+   "rating": 5,
+   "content": "very good App. So easy to use and navigate to different options.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-07T20:01:08",
+   "userName": "Deloris Davis"
   }
  ],
- "record_count": 3803,
- "last_fetch_utc": "2026-12-08T19:04:21.606911+00:00"
+ "record_count": 3818,
+ "last_fetch_utc": "2026-12-09T21:43:34.729088+00:00"
 }

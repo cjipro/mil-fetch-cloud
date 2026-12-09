@@ -13153,8 +13153,40 @@
    "version": "7.73.0",
    "date": "2026-12-06T14:10:12-07:00",
    "author": "shabbir jogiat 786"
+  },
+  {
+   "rating": 3,
+   "title": "Needy",
+   "review": "Excellent app but constantly asking for star rating",
+   "version": "7.73.1",
+   "date": "2026-12-07T09:40:18-07:00",
+   "author": "Saman345"
+  },
+  {
+   "rating": 5,
+   "title": "Review",
+   "review": "Love the app , quick and efficient",
+   "version": "7.73.1",
+   "date": "2026-12-07T08:26:00-07:00",
+   "author": "Nel x"
+  },
+  {
+   "rating": 5,
+   "title": "Bank",
+   "review": "Happy with site",
+   "version": "7.73.0",
+   "date": "2026-12-07T02:17:43-07:00",
+   "author": "The Lobster 123"
+  },
+  {
+   "rating": 5,
+   "title": "Best Business mobile banking",
+   "review": "Best overdraft facilities  and an easy-to-use app.",
+   "version": "7.73.0",
+   "date": "2026-12-07T02:05:52-07:00",
+   "author": "keyvan.F"
   }
  ],
- "record_count": 1644,
- "last_fetch_utc": "2026-12-08T19:04:09.204365+00:00"
+ "record_count": 1648,
+ "last_fetch_utc": "2026-12-09T21:43:24.594328+00:00"
 }

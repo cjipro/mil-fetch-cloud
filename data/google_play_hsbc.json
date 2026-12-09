@@ -16441,8 +16441,72 @@
    "reviewCreatedVersion": "3.76.30",
    "at": "2026-12-07T00:05:10",
    "userName": "John Gratton"
+  },
+  {
+   "rating": 5,
+   "content": "updated app and refund abit",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-08T19:40:15",
+   "userName": "Waqar Hussain"
+  },
+  {
+   "rating": 5,
+   "content": "Easy app to use",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-08T18:35:46",
+   "userName": "Barbara-ann Robertson"
+  },
+  {
+   "rating": 1,
+   "content": "works most of the time.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-08T17:15:39",
+   "userName": "William Vaughan"
+  },
+  {
+   "rating": 5,
+   "content": "good",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.76.30",
+   "at": "2026-12-08T17:04:19",
+   "userName": "Zia Rauf"
+  },
+  {
+   "rating": 1,
+   "content": "forced to use by bank. so changed banks.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-08T16:29:05",
+   "userName": "Paul Tucker"
+  },
+  {
+   "rating": 5,
+   "content": "Quality service delivery",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-08T16:01:38",
+   "userName": "Ufuoma Glory Matthew"
+  },
+  {
+   "rating": 5,
+   "content": "its my first time that i am using hsbc uk and its so easy and understandable to use and i prefer this hsbc uk to every people who is looking to open bank account loved it",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.76.30",
+   "at": "2026-12-08T15:46:23",
+   "userName": "Sushil Gurungkh"
+  },
+  {
+   "rating": 2,
+   "content": "New update with dark mode hides text. The text in certain parts is dark (I was trying to change balance forecast on an outgoing bill) so when in dark mode you can't see it. To change go to your profile icon in top right, click settings, theme and click to light",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-08T07:32:04",
+   "userName": "Clare Guilding"
   }
  ],
- "record_count": 2055,
- "last_fetch_utc": "2026-12-08T19:04:14.585079+00:00"
+ "record_count": 2063,
+ "last_fetch_utc": "2026-12-09T21:43:29.080699+00:00"
 }
