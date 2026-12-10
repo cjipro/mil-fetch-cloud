@@ -15033,8 +15033,56 @@
    "reviewCreatedVersion": null,
    "at": "2026-12-07T20:55:05",
    "userName": "Louise OBrien"
+  },
+  {
+   "rating": 5,
+   "content": "excellent service and great extras",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.12.0",
+   "at": "2026-12-09T18:30:27",
+   "userName": "Colin Rees"
+  },
+  {
+   "rating": 5,
+   "content": "Monzo are fantastic \ud83d\udc4f",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.12.0",
+   "at": "2026-12-09T16:20:19",
+   "userName": "Lily Oyibo"
+  },
+  {
+   "rating": 1,
+   "content": "sick of Monzo blocking all my transfers because they think they know better than me what I should do with my money. I'm going to close my account",
+   "thumbsUpCount": 2,
+   "reviewCreatedVersion": "8.12.0",
+   "at": "2026-12-09T15:31:48",
+   "userName": "Pierre"
+  },
+  {
+   "rating": 3,
+   "content": "log in problems",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.12.0",
+   "at": "2026-12-09T13:02:05",
+   "userName": "Jason Spate"
+  },
+  {
+   "rating": 5,
+   "content": "Really happy with Monzo, Easy to use, quick transactions and great features. Makes managing money so much simpler. Definitely recommend. i dont usually give reviews but this is definitely worth the 5 stars.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.11.0",
+   "at": "2026-12-09T00:29:43",
+   "userName": "Alex ionut Tudor"
+  },
+  {
+   "rating": 5,
+   "content": "Excellent",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.12.0",
+   "at": "2026-12-08T22:36:56",
+   "userName": "Anthony Bell"
   }
  ],
- "record_count": 1879,
- "last_fetch_utc": "2026-12-09T21:43:31.003587+00:00"
+ "record_count": 1885,
+ "last_fetch_utc": "2026-12-10T23:32:24.316180+00:00"
 }

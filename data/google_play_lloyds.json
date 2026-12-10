@@ -56929,8 +56929,128 @@
    "reviewCreatedVersion": "197.05",
    "at": "2026-12-07T19:35:55",
    "userName": "John Marsh"
+  },
+  {
+   "rating": 5,
+   "content": "The app is user friendly and very easy to navigate",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-09T21:31:26",
+   "userName": "Brother Bear"
+  },
+  {
+   "rating": 5,
+   "content": "so easy to use I love it",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "197.05",
+   "at": "2026-12-09T21:16:11",
+   "userName": "Ursula Cardin"
+  },
+  {
+   "rating": 5,
+   "content": "Dies the job.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-09T20:00:20",
+   "userName": "Debra Baldwin"
+  },
+  {
+   "rating": 1,
+   "content": "poor",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "193.03",
+   "at": "2026-12-09T19:20:28",
+   "userName": "luke davies"
+  },
+  {
+   "rating": 5,
+   "content": "Good",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "197.05",
+   "at": "2026-12-09T16:48:15",
+   "userName": "paul"
+  },
+  {
+   "rating": 5,
+   "content": "best",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-09T16:39:31",
+   "userName": "Milinda Sanjeewa Amarabandu"
+  },
+  {
+   "rating": 5,
+   "content": "I like it easy to find and usee",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-09T16:14:30",
+   "userName": "Carol Coward"
+  },
+  {
+   "rating": 1,
+   "content": "Trying to sign up on my android phone, and it fails after the phonecall where you enter the number at the end!!",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-09T15:44:29",
+   "userName": "Mark Turner"
+  },
+  {
+   "rating": 3,
+   "content": "Two problems: 1)Payees names can't be edited or replaced with a nickname eg to differentiate accounts with the same name. 2) although we can add a reference to a payment, it doesn't show up on screen or on the paper statement - this is a huge frustration.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "197.05",
+   "at": "2026-12-09T15:25:00",
+   "userName": "David D"
+  },
+  {
+   "rating": 1,
+   "content": "poor performance",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-09T14:35:16",
+   "userName": "Graham Joyce"
+  },
+  {
+   "rating": 5,
+   "content": "very easy",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "197.05",
+   "at": "2026-12-09T13:46:16",
+   "userName": "John Spencer"
+  },
+  {
+   "rating": 4,
+   "content": "easy to follow",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "197.05",
+   "at": "2026-12-09T11:20:17",
+   "userName": "Jenny Everett"
+  },
+  {
+   "rating": 5,
+   "content": "Fast access, easy to navigate and seamlessly informative.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "197.05",
+   "at": "2026-12-09T09:49:47",
+   "userName": "Bobson Evivie"
+  },
+  {
+   "rating": 5,
+   "content": "I can't find my aaccounts",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "197.05",
+   "at": "2026-12-09T04:32:30",
+   "userName": "Gladys Dean"
+  },
+  {
+   "rating": 5,
+   "content": "Love this \ud83d\ude00",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "197.05",
+   "at": "2026-12-09T01:40:17",
+   "userName": "JoJo C Hall"
   }
  ],
- "record_count": 7116,
- "last_fetch_utc": "2026-12-09T21:43:27.306356+00:00"
+ "record_count": 7131,
+ "last_fetch_utc": "2026-12-10T23:32:19.555533+00:00"
 }

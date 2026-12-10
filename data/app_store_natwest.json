@@ -13185,8 +13185,64 @@
    "version": "7.73.0",
    "date": "2026-12-07T02:05:52-07:00",
    "author": "keyvan.F"
+  },
+  {
+   "rating": 4,
+   "title": "Great",
+   "review": "User friendly",
+   "version": "7.73.1",
+   "date": "2026-12-09T08:57:29-07:00",
+   "author": "kamilucky"
+  },
+  {
+   "rating": 4,
+   "title": "Easy and clear",
+   "review": "I find it easy to use. Nice having all finances together. Some titles can be confusing. But otherwise it\u2019s great.",
+   "version": "7.73.1",
+   "date": "2026-12-09T08:47:46-07:00",
+   "author": "Jbjnj"
+  },
+  {
+   "rating": 5,
+   "title": "Easy logical banking.",
+   "review": "That\u2019s it in a nutshell.",
+   "version": "7.73.1",
+   "date": "2026-12-09T01:39:04-07:00",
+   "author": "TalentManager"
+  },
+  {
+   "rating": 5,
+   "title": "It\u2019s a Banker",
+   "review": "Terrible am unable to access my bank statement or transactions as I\u2019m house bound bin withe th Nat West system for 70 years since the District Bank n now may have to change I\u2019m aghast at the inability to find my accounts but the back up was second to none \u00e0 great confidence booster to the Bank am so pleased n relieved at the service provided excellent",
+   "version": "7.73.1",
+   "date": "2026-12-08T08:40:59-07:00",
+   "author": "Fatteee"
+  },
+  {
+   "rating": 5,
+   "title": "Helpful",
+   "review": "This app is great because it\u2019s easy to use. You see and understand everything and what you\u2019re doing.\nOnly one little thing though, it\u2019d be even more helpful and great if in addition to the account details you\u2019re sending to, the name of that bank would also show as it saves you having to check cards etc to be sure you\u2019re sending to the right account.",
+   "version": "7.73.1",
+   "date": "2026-12-08T06:36:56-07:00",
+   "author": "Pinkiebelle"
+  },
+  {
+   "rating": 2,
+   "title": "Still not optimised for iPhone Duo",
+   "review": "Is a good banking app with everything you need. However despite many updates there\u2019s still no support for iPhone Duo. It\u2019s not even recompiled on ios27.1 SDK for basic improvement despite very little work required by the devs to achieve that...",
+   "version": "7.73.1",
+   "date": "2026-12-08T04:38:51-07:00",
+   "author": "data_monkey"
+  },
+  {
+   "rating": 5,
+   "title": "Great App",
+   "review": "So easy to use",
+   "version": "7.73.1",
+   "date": "2026-12-08T01:15:36-07:00",
+   "author": "jeff2456"
   }
  ],
- "record_count": 1648,
- "last_fetch_utc": "2026-12-09T21:43:24.594328+00:00"
+ "record_count": 1655,
+ "last_fetch_utc": "2026-12-10T23:32:16.546786+00:00"
 }

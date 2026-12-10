@@ -60473,8 +60473,240 @@
    "reviewCreatedVersion": "10.158",
    "at": "2026-12-07T20:13:00",
    "userName": "Tara May"
+  },
+  {
+   "rating": 5,
+   "content": "The best Bank in the world.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "10.157.3",
+   "at": "2026-12-09T22:14:58",
+   "userName": "Ahmad Shadab Azizi"
+  },
+  {
+   "rating": 1,
+   "content": "endless selfie verification loop still locked out the support had me running up and down the stairs for a pen to prove who I am and I'm still bloody locked out",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.82.3",
+   "at": "2026-12-09T22:04:37",
+   "userName": "SniperSadie"
+  },
+  {
+   "rating": 1,
+   "content": "There's a severe Open Banking bug in the Android client. When paying via an Open Banking (PSD2) link where the recipient IBAN is also a personal Revolut account (LT IBAN), the Revolut app opens the payment approval screen, but the \"Confirm\" button stays greyed out and unclickable. Paying external bank IBANs works fine, and the exact same Revolut-to-Revolut Open Banking flow works without issue on iOS. Please fix this Android UI validation bug on intra-Revolut Open Banking transfers.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "10.158",
+   "at": "2026-12-09T21:38:01",
+   "userName": "Matej Mulej"
+  },
+  {
+   "rating": 5,
+   "content": "it's great \ud83d\udc4d",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "10.158",
+   "at": "2026-12-09T19:47:40",
+   "userName": "Anonymous"
+  },
+  {
+   "rating": 5,
+   "content": "solid banking app",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "10.159",
+   "at": "2026-12-09T19:30:19",
+   "userName": "Sean.C"
+  },
+  {
+   "rating": 5,
+   "content": "great for managing money, altho idk what update they did but i couldnt get into my app for abit said my phone wasnt supported smth like that and over a short amount of time it got sorted but amazing app",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "10.159",
+   "at": "2026-12-09T18:57:24",
+   "userName": "Joseph Downing"
+  },
+  {
+   "rating": 5,
+   "content": "Can't complain, does everything I need",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "10.159",
+   "at": "2026-12-09T18:36:03",
+   "userName": "Mathias Kronemann"
+  },
+  {
+   "rating": 5,
+   "content": "one of the best bank application",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "10.159",
+   "at": "2026-12-09T18:32:35",
+   "userName": "Dina Onalbay"
+  },
+  {
+   "rating": 1,
+   "content": "1 stella. Ho chiesto la revoca del consenso ai futuri addebiti ricorrenti verso un merchant. Revolut ha rifiutato: bollette o altri non si possono bloccare. Ai sensi della PSD2, Direttiva (UE) 2015/2366, il consenso a una serie di pagamenti \u00e8 revocabile in qualsiasi momento prima dell'irrevocabilit\u00e0. Il blocco non estingue il debito verso il merchant, ma impedisce nuovi addebiti. La whitelist Apple, Google, Others \u00e8 indeterminata e rende inefficace il controllo pubblicizzato. Di fatto.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "10.159",
+   "at": "2026-12-09T18:08:27",
+   "userName": "Zak Mr"
+  },
+  {
+   "rating": 3,
+   "content": "Warning: Revolut restricted my full balance over a transaction I make every month. They called that routine transaction not legitimate and launched a 7 day investigation. I do not have 7 days to go without my money. I have bills to pay and groceries to get. If this had not happened, this would be a four star review. If this issue is resolved by the end of today, I will update my review to four stars.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "10.159",
+   "at": "2026-12-09T17:40:10",
+   "userName": "Dakota Van Alstyne"
+  },
+  {
+   "rating": 3,
+   "content": "It works when you have to pay, but it doesn't let you log in and follow your transactions. The message \"An error occured\" pops all the time. It does not recognise my phone number but won't let me log in using my email (That's how I registered, using both) and the worst part is why there are no real invoices when we need them but just long ...... dots.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "10.159",
+   "at": "2026-12-09T15:19:30",
+   "userName": "avni Xhemajli"
+  },
+  {
+   "rating": 1,
+   "content": "I am transgender and this app uses my old name. It won't let me change it or even get the app to address me using my chosen name. I cannot change my legal name. At the very least, this app should not deadname me every time I open it. Ironically, Revolut offers a card with a Trans Pride \ud83c\udff3\ufe0f\u200d\u26a7\ufe0f flag design \u2014 but the card has my deadname on it! Major customer experience fail. I'll take my money elsewhere.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-09T15:08:10",
+   "userName": "Andi PropertyOfMyCat"
+  },
+  {
+   "rating": 3,
+   "content": "not optimized for external screen of flip phones",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-09T14:37:32",
+   "userName": "Ivan Markevych"
+  },
+  {
+   "rating": 5,
+   "content": "Very good",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-09T12:50:33",
+   "userName": "Ibrahim Ahmed"
+  },
+  {
+   "rating": 1,
+   "content": "I have sold assets to buy crypto instead and accepted and acknowledged everything, but still the same prompt keeps popping up again and again to acknowledge the already acknowledged documents... The app is buggy which will cost you. also they are dropping the support for holding silver/gold/copper without any reason with a few month long notice period, which is nothing in case of these assets. Use more reliable platforms! They are not trustworthy.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "10.159",
+   "at": "2026-12-09T10:41:50",
+   "userName": "S\u00e1ndor Tam\u00e1s Megyeri"
+  },
+  {
+   "rating": 5,
+   "content": "The best easiest to use banking app, so much features. incredible",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "10.159",
+   "at": "2026-12-09T09:46:14",
+   "userName": "Achiles Achiles"
+  },
+  {
+   "rating": 4,
+   "content": "OK when it works, but does not launch on LineageOS. Edit: any excuse of \"security reasons\" is unsound, as the app would run on older firmware that has long stopped receiving security updates. This is just contributing to planned obsolescence.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-09T09:00:08",
+   "userName": "USERgame"
+  },
+  {
+   "rating": 5,
+   "content": "very good. i see why they are too company in the world",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "10.159",
+   "at": "2026-12-09T08:54:21",
+   "userName": "Vladimir Vladimirov"
+  },
+  {
+   "rating": 1,
+   "content": "They say no SSI but they asking for all of your personal information..idk what to think at this point about this app.. just weird if you ask me.. then it won't let me close the account which is even stranger..",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "10.159",
+   "at": "2026-12-09T08:45:50",
+   "userName": "jaz will"
+  },
+  {
+   "rating": 5,
+   "content": "good but needs feature to put cash in to the account. please do this.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "10.159",
+   "at": "2026-12-09T08:00:11",
+   "userName": "Richard Morgan"
+  },
+  {
+   "rating": 5,
+   "content": "love my revolut account now only if it will hurry up and get check deposits available it will be the only bank account I'll need",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "10.159",
+   "at": "2026-12-09T07:36:41",
+   "userName": "Terry Duran"
+  },
+  {
+   "rating": 5,
+   "content": "Revolut is a modern financial app with convenient money management and payment features. Its digital banking tools make managing finances easier",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "10.159",
+   "at": "2026-12-09T06:38:18",
+   "userName": "lyka marisse"
+  },
+  {
+   "rating": 5,
+   "content": "I like it.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "10.159",
+   "at": "2026-12-09T06:11:33",
+   "userName": "Gabriel Cosmin"
+  },
+  {
+   "rating": 2,
+   "content": "not safe",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "10.159",
+   "at": "2026-12-09T05:27:34",
+   "userName": "Carl Borg Crockford"
+  },
+  {
+   "rating": 1,
+   "content": "Ser\u00eda posible puedan retirar las restricciones de Bootloader? Quisiera tenerla en mi tel\u00e9fono principal pero por las restricciones no puedo usarla y tampoco tienen banca en l\u00ednea :c Uso una ROM de Xiaomi.eu",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "10.159",
+   "at": "2026-12-09T04:28:31",
+   "userName": "Eddy Castellanos"
+  },
+  {
+   "rating": 5,
+   "content": "I like it",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "10.159",
+   "at": "2026-12-09T04:04:56",
+   "userName": "Aungnyein Hnin"
+  },
+  {
+   "rating": 5,
+   "content": "I love it",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "10.159",
+   "at": "2026-12-09T03:50:12",
+   "userName": "Aroldis Rodriguez"
+  },
+  {
+   "rating": 1,
+   "content": "I couldn't even get past the ID verification screen. It would capture a pic of my license but would not go further. After about 6 tries I uninstalled. This must be a sign lol.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-08T23:01:31",
+   "userName": "Stephanie Renee Morris"
+  },
+  {
+   "rating": 5,
+   "content": "good",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "10.159",
+   "at": "2026-12-08T21:51:14",
+   "userName": "Ahasun Islam"
   }
  ],
- "record_count": 7559,
- "last_fetch_utc": "2026-12-09T21:43:32.853949+00:00"
+ "record_count": 7588,
+ "last_fetch_utc": "2026-12-10T23:32:27.723012+00:00"
 }

@@ -16617,8 +16617,64 @@
    "reviewCreatedVersion": "07.73.0000.49050.0",
    "at": "2026-12-07T23:21:46",
    "userName": "Naeem Ahmed"
+  },
+  {
+   "rating": 5,
+   "content": "Extremely good",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-09T23:12:21",
+   "userName": "Dee Lewis"
+  },
+  {
+   "rating": 5,
+   "content": "brilliant easy to set up.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-09T17:39:26",
+   "userName": "Barbara"
+  },
+  {
+   "rating": 5,
+   "content": "\ud83d\ude04",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-09T14:24:43",
+   "userName": "richard hirst"
+  },
+  {
+   "rating": 5,
+   "content": "Easier than I thought \ud83d\udc4d\ud83d\udc4d",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-09T12:04:11",
+   "userName": "David Prothero"
+  },
+  {
+   "rating": 1,
+   "content": "so behind the times compared to other banks. You need to review what you do and offer with your app services",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-09T09:24:41",
+   "userName": "Edward Stuart"
+  },
+  {
+   "rating": 5,
+   "content": "Very Economical to Use..",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-09T07:30:20",
+   "userName": "Zacxide Beatz"
+  },
+  {
+   "rating": 1,
+   "content": "Sent notification at 5 in the morning even though phone was on airplane mode, not great.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-09T06:16:22",
+   "userName": "Lee"
   }
  ],
- "record_count": 2077,
- "last_fetch_utc": "2026-12-09T21:43:25.415986+00:00"
+ "record_count": 2084,
+ "last_fetch_utc": "2026-12-10T23:32:17.590433+00:00"
 }
