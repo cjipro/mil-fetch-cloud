@@ -16577,8 +16577,88 @@
    "reviewCreatedVersion": "3.77.0",
    "at": "2026-12-08T22:41:49",
    "userName": "BigC Gaming"
+  },
+  {
+   "rating": 4,
+   "content": "Dark mode at last, such an easy way to up the app experience",
+   "thumbsUpCount": 11,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-10T23:23:46",
+   "userName": "Andy Crayden"
+  },
+  {
+   "rating": 5,
+   "content": "App works well. Never had any issues. More features are been added over time which make my banking easy.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-10T21:22:18",
+   "userName": "Luke Robson"
+  },
+  {
+   "rating": 1,
+   "content": "good",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-10T20:52:22",
+   "userName": "Lozai Lozai"
+  },
+  {
+   "rating": 5,
+   "content": "Great phone app, can't fault it.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-10T19:06:23",
+   "userName": "Richard Phillips"
+  },
+  {
+   "rating": 5,
+   "content": "great for helping family",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.75.30",
+   "at": "2026-12-10T14:40:36",
+   "userName": "julian mayfield"
+  },
+  {
+   "rating": 1,
+   "content": "One of the dumb things about statements is that they need 24 hours to generate an up-to-date statement, while all other banks do it in no time. On that, they are still in the typewriter age.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-10T14:04:12",
+   "userName": "Arun Raj Anil"
+  },
+  {
+   "rating": 1,
+   "content": "The new version of the app does not let you schedule payments when you don't have sufficient funds at the time that you are creating the schedule, even if you schedule to transfer the funds on the same day. It looks like it is misleading to either miss your payment day on your credit card or the bank wants to have an advance payment on your credit card to use the money themselves and not on the due date.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-10T11:18:15",
+   "userName": "Luz Espino"
+  },
+  {
+   "rating": 1,
+   "content": "ridiculously picky about other apps and the scanner is a nightmare",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-10T06:07:19",
+   "userName": "Alex May"
+  },
+  {
+   "rating": 5,
+   "content": "super easy to use",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-10T01:36:45",
+   "userName": "Ivan Gregory"
+  },
+  {
+   "rating": 1,
+   "content": "Awful",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-09T23:50:17",
+   "userName": "Simon Rain"
   }
  ],
- "record_count": 2072,
- "last_fetch_utc": "2026-12-10T23:32:21.837766+00:00"
+ "record_count": 2082,
+ "last_fetch_utc": "2026-12-11T23:55:33.832062+00:00"
 }
