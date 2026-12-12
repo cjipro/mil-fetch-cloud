@@ -16657,8 +16657,64 @@
    "reviewCreatedVersion": "3.77.0",
    "at": "2026-12-09T23:50:17",
    "userName": "Simon Rain"
+  },
+  {
+   "rating": 1,
+   "content": "forcing me to give away my hard earned money",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-11T15:52:26",
+   "userName": "Krystian Z"
+  },
+  {
+   "rating": 3,
+   "content": "good",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-11T15:41:53",
+   "userName": "Elton Gjishti"
+  },
+  {
+   "rating": 1,
+   "content": "Easy to see balance but paying in cheques is difficult. The app won't take a picture of the cheque until it thinks its correct. Update- Years later and your app is still bad at depositing cheques. I use a Lloyd's app for a business account and it works 100x better.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-11T14:21:23",
+   "userName": "Nigel Archer"
+  },
+  {
+   "rating": 5,
+   "content": "very easy to use",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.3",
+   "at": "2026-12-11T12:02:10",
+   "userName": "Paul Jenkins"
+  },
+  {
+   "rating": 5,
+   "content": "HSBC staff are always helpful, clear, informative, polite & friendly, thank you.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-11T11:14:21",
+   "userName": "Yasmin"
+  },
+  {
+   "rating": 1,
+   "content": "Useless",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.3",
+   "at": "2026-12-11T10:12:44",
+   "userName": "David Baxter"
+  },
+  {
+   "rating": 5,
+   "content": "Brilliant Bank with an app that's equally good. I have been a very happy customer for over 40 years and have no need, reason, nor wish to change. The HSBC banking app is easy to use, navigate and has all the functions I need from a banking app. My Spanish account could learn a lot from them.",
+   "thumbsUpCount": 1,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-11T07:26:02",
+   "userName": "George Allpress"
   }
  ],
- "record_count": 2082,
- "last_fetch_utc": "2026-12-11T23:55:33.832062+00:00"
+ "record_count": 2089,
+ "last_fetch_utc": "2026-12-12T22:43:39.370346+00:00"
 }

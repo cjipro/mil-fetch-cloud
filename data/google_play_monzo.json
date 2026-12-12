@@ -15137,8 +15137,64 @@
    "reviewCreatedVersion": "8.2.0",
    "at": "2026-10-02T02:05:00",
    "userName": "Ronald MacDonald"
+  },
+  {
+   "rating": 1,
+   "content": "won't download",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-11T22:29:47",
+   "userName": "Evelyn Fletcher"
+  },
+  {
+   "rating": 5,
+   "content": "Can't see my account",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.4.0",
+   "at": "2026-12-11T22:16:51",
+   "userName": "Noel Hammond"
+  },
+  {
+   "rating": 4,
+   "content": "brill customer services ..especially Gary x",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.11.0",
+   "at": "2026-12-11T18:33:42",
+   "userName": "kd Smout70"
+  },
+  {
+   "rating": 5,
+   "content": "it is the best bank going",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.12.0",
+   "at": "2026-12-11T18:31:47",
+   "userName": "Darci Drummond"
+  },
+  {
+   "rating": 5,
+   "content": "Is quickly",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.12.0",
+   "at": "2026-12-11T16:11:03",
+   "userName": "Michel Tudiabioko"
+  },
+  {
+   "rating": 5,
+   "content": "Great company",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.12.0",
+   "at": "2026-12-11T16:05:20",
+   "userName": "Livingstone Mokena"
+  },
+  {
+   "rating": 5,
+   "content": "liked it loved it telling everyone",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.5.0",
+   "at": "2026-11-03T16:01:42",
+   "userName": "REDNECK akaPsychopath (maddforit)"
   }
  ],
- "record_count": 1892,
- "last_fetch_utc": "2026-12-11T23:55:35.283160+00:00"
+ "record_count": 1899,
+ "last_fetch_utc": "2026-12-12T22:43:41.073655+00:00"
 }

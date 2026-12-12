@@ -30857,8 +30857,136 @@
    "reviewCreatedVersion": "8.31.1",
    "at": "2026-12-09T23:33:48",
    "userName": "Mark Boyd"
+  },
+  {
+   "rating": 4,
+   "content": "App neatly designed and easy to navigate through.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-11T20:05:51",
+   "userName": "Trevon Ford"
+  },
+  {
+   "rating": 1,
+   "content": "App is completely useless. Doesn't allow you to perform the most fundamental and basic task of paying off your balance. when you try to pay and you exit the app to process the approval with your bank, it loses track of the progress nullfying the entire payment flow making it completely useless as an application. Please QA test your applications guys",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.30.2",
+   "at": "2026-12-11T19:01:00",
+   "userName": "Jamie Corry"
+  },
+  {
+   "rating": 1,
+   "content": "Completely incompetent bank and a brain-dead assistant. It keeps telling me to close my account on the web page, then throws an error demanding another account to transfer my balance. My balance is \u00a30.00. Did whoever built this fail primary school maths?",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-11T17:51:33",
+   "userName": "Skirmantas Ambrutis"
+  },
+  {
+   "rating": 1,
+   "content": "New app makes it impossible to track where my account balance is without having to go into individual transactions. Previously the balance after every transaction was visible. I could previously compare with similar date in a previous month to establish if I have enough to see me through the month. The new app takes that away. ive been into an OD more times this month than in previous 12. Every other bank account app I have has this balance view after each transaction.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-11T14:45:13",
+   "userName": "yoxi yox"
+  },
+  {
+   "rating": 1,
+   "content": "The new version is a backwards step Barclays, have you not heard of the old adage ?If it ain't broke, don\u2019t fix it. \" What you've now given us is a jumbled up fancy looking version that is less functionally efficient. There's now far more scrolling, and some of the useful items have disappeared, eg, daily totals. The simplest way to fix it? Give us back the old version. The ability to download account data in the app is still missing. Why isn't there a version for Android tablets?",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-11T14:36:18",
+   "userName": "David Stamp"
+  },
+  {
+   "rating": 5,
+   "content": "Good",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-11T13:41:09",
+   "userName": "John Bullingham"
+  },
+  {
+   "rating": 4,
+   "content": "I used to rave about this app, but recently they seem to have dumbed it down. can we have the old one back?",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-11T13:11:53",
+   "userName": "Richard Mason"
+  },
+  {
+   "rating": 5,
+   "content": "The App is so easy to use",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-11T13:10:57",
+   "userName": "Bernie Glover"
+  },
+  {
+   "rating": 5,
+   "content": "is the best",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-11T11:37:46",
+   "userName": "Momed Momud"
+  },
+  {
+   "rating": 5,
+   "content": "App works well .",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-11T10:16:29",
+   "userName": "Pieter De Jager"
+  },
+  {
+   "rating": 1,
+   "content": "I used to be able to see a running total of my balance for each day, it was incredibly useful; easy to see and track my spending habits. Now, I can only see the total spent for each day with zero context as to how it relates to my balance which isn't useful in the slightest.",
+   "thumbsUpCount": 5,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-11T10:15:46",
+   "userName": "Mikibish"
+  },
+  {
+   "rating": 5,
+   "content": "'tis ok innit.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-11T10:03:17",
+   "userName": "Mark Harrop"
+  },
+  {
+   "rating": 5,
+   "content": "I have registered numerous times and I still can't get into my account.Today 11/12/26 I spoke to a gentleman in Barclays who helped me through reregistering and I now have updated, so far so good. Thank you to the gentleman who I spoke with he was very helpful and patient.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-11T09:51:44",
+   "userName": "Sue Toms"
+  },
+  {
+   "rating": 5,
+   "content": "it gets better all the time.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-11T08:12:07",
+   "userName": "Tony Pinto"
+  },
+  {
+   "rating": 1,
+   "content": "Struggling to open my app after the updating",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-11T00:56:32",
+   "userName": "Mohammed Ebdelseed"
+  },
+  {
+   "rating": 5,
+   "content": "its very good and easy to use i do like the protection feature, i just hope it asked is this your own account as well",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-11T00:26:21",
+   "userName": "Hong Luong"
   }
  ],
- "record_count": 3857,
- "last_fetch_utc": "2026-12-11T23:55:38.571909+00:00"
+ "record_count": 3873,
+ "last_fetch_utc": "2026-12-12T22:43:45.072074+00:00"
 }
