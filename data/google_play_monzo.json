@@ -15193,8 +15193,32 @@
    "reviewCreatedVersion": "8.5.0",
    "at": "2026-11-03T16:01:42",
    "userName": "REDNECK akaPsychopath (maddforit)"
+  },
+  {
+   "rating": 5,
+   "content": "great",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.12.0",
+   "at": "2026-12-12T18:26:25",
+   "userName": "Ehtesham Shah"
+  },
+  {
+   "rating": 5,
+   "content": "Great",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.12.0",
+   "at": "2026-12-12T11:48:55",
+   "userName": "Amanda Janse van Rensburg"
+  },
+  {
+   "rating": 5,
+   "content": "Good reliable app",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.12.0",
+   "at": "2026-12-12T00:57:11",
+   "userName": "Curtis Fieldsend"
   }
  ],
- "record_count": 1899,
- "last_fetch_utc": "2026-12-12T22:43:41.073655+00:00"
+ "record_count": 1902,
+ "last_fetch_utc": "2026-12-13T22:16:16.603705+00:00"
 }

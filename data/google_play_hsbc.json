@@ -16713,8 +16713,64 @@
    "reviewCreatedVersion": "3.77.0",
    "at": "2026-12-11T07:26:02",
    "userName": "George Allpress"
+  },
+  {
+   "rating": 4,
+   "content": "Can you include a real-time \"pending transactions\" section in latest transactions for more transparency? Some transactions are not there in pending , although the balance has changed. Thanks",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-12T20:45:40",
+   "userName": "Laurentiu Grigore"
+  },
+  {
+   "rating": 1,
+   "content": "you are tight and no supportive",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-12T20:31:12",
+   "userName": "D \u201cEusebio\u201d Maha"
+  },
+  {
+   "rating": 5,
+   "content": "it makes it easieras I'm not able to get out all the time.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-12T14:31:05",
+   "userName": "Deborah Britten"
+  },
+  {
+   "rating": 4,
+   "content": "I love the dark mode update, but you've some contrast issues on a few screens. Transaction details, the text is unreadable and not acceptable for accessibility.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-12T10:30:25",
+   "userName": "Surzy Bakes"
+  },
+  {
+   "rating": 5,
+   "content": "Great....",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-12T10:17:44",
+   "userName": "Daphne Perry"
+  },
+  {
+   "rating": 1,
+   "content": "used to work but now it won't at all. I don't know what to do. I need the app to approve online purchases but it's refusing to work at all. Help HSBC",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-12T08:15:33",
+   "userName": "Tony"
+  },
+  {
+   "rating": 5,
+   "content": "easy transfering",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-12T01:44:16",
+   "userName": "Lesley Jamieson"
   }
  ],
- "record_count": 2089,
- "last_fetch_utc": "2026-12-12T22:43:39.370346+00:00"
+ "record_count": 2096,
+ "last_fetch_utc": "2026-12-13T22:16:12.831830+00:00"
 }

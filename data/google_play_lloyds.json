@@ -57353,8 +57353,104 @@
    "reviewCreatedVersion": null,
    "at": "2026-12-11T00:43:39",
    "userName": "Anthony Cheek"
+  },
+  {
+   "rating": 5,
+   "content": "Decent app",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-12T21:32:05",
+   "userName": "HARDEEP Kaur (Lady.H)"
+  },
+  {
+   "rating": 1,
+   "content": "they sent me an activation code in the post and it was apparently incorrect in the app",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-12T20:20:34",
+   "userName": "Arran Harris"
+  },
+  {
+   "rating": 1,
+   "content": "Terrible transition experience. Forced to use this from functional Halifax app which is no longer available. Zero guidance on accessing Halifax account using this app. 30 minutes wait for customer service.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-12T14:53:28",
+   "userName": "A R"
+  },
+  {
+   "rating": 5,
+   "content": "Using Lloyd's mobile banking app has made my life alot easier. I find it pretty self explanatory which is great, I can navigate to what I need to do without any problems. Highly recommend \ud83d\udc4c",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-12T14:06:19",
+   "userName": "Max Crowson"
+  },
+  {
+   "rating": 2,
+   "content": "Bug report: cheque scan is non-functional. it often doesn't pick up text of hand-written cheques due to the insurance if using B+W colour format and the terrible resolution.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-12T12:57:54",
+   "userName": "ScottC"
+  },
+  {
+   "rating": 1,
+   "content": "never worked , always technical issues error. as a Halifax customer ported to Lloyds this app never worked for me besides couple of times. I always get technical issues error after I try and login. no other banking app has given me such trouble , pathetic experience.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-12T12:15:15",
+   "userName": "Vamshi Nooka"
+  },
+  {
+   "rating": 5,
+   "content": "it's easier for seniors",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-12T10:28:04",
+   "userName": "JENNIFER Hand"
+  },
+  {
+   "rating": 1,
+   "content": "Won't log on Lloyd's say it's an issue affecting some users no time to fix been like this for months only way to get updated is long wait on phone very poor",
+   "thumbsUpCount": 1,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-12T05:44:49",
+   "userName": "Jon"
+  },
+  {
+   "rating": 1,
+   "content": "buggy, doesn't let me log in half of the time and popups",
+   "thumbsUpCount": 1,
+   "reviewCreatedVersion": "197.05",
+   "at": "2026-12-12T04:26:38",
+   "userName": "S"
+  },
+  {
+   "rating": 1,
+   "content": "I have banked with Halifax for 17 years but now might change since they have merged with Lloyds because this app is terrible, tells me half the time there's a technical issue and can't access my online banking and the other time i doesn't show all my accounts to be able to transfer money. Layout is ridiculous and just overall isn't as functional as the Halifax app was.",
+   "thumbsUpCount": 1,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-12T01:02:28",
+   "userName": "Danielle"
+  },
+  {
+   "rating": 3,
+   "content": "This used to be my favourite banking app, but I now see that incoming Faster Payments no longer show the payment reference. The person sending me money has included a payment reference at his end, but I can't see this in the Lloyds app. This is an unfortunate downgrade, which makes the app less useful. Will this please be rectified?",
+   "thumbsUpCount": 56,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-11T22:46:59",
+   "userName": "Robert Dagnall"
+  },
+  {
+   "rating": 4,
+   "content": "the only thing I can say about this app is that if you do block yourself out of it for whatever reason, forget your password. they will need to send you a code through the post",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "197.05",
+   "at": "2026-12-06T08:29:31",
+   "userName": "Stuart McKeating"
   }
  ],
- "record_count": 7169,
- "last_fetch_utc": "2026-12-12T22:43:37.796903+00:00"
+ "record_count": 7181,
+ "last_fetch_utc": "2026-12-13T22:16:11.480071+00:00"
 }
