@@ -15217,8 +15217,24 @@
    "reviewCreatedVersion": "8.12.0",
    "at": "2026-12-12T00:57:11",
    "userName": "Curtis Fieldsend"
+  },
+  {
+   "rating": 1,
+   "content": "Verification text to mobile phone number in order to register is not sending",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-13T19:00:33",
+   "userName": "O O"
+  },
+  {
+   "rating": 5,
+   "content": "perfect application",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.12.0",
+   "at": "2026-12-13T16:11:38",
+   "userName": "Laci Lazar"
   }
  ],
- "record_count": 1902,
- "last_fetch_utc": "2026-12-13T22:16:16.603705+00:00"
+ "record_count": 1904,
+ "last_fetch_utc": "2026-12-15T02:42:57.592462+00:00"
 }
