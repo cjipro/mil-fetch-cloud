@@ -15305,8 +15305,48 @@
    "reviewCreatedVersion": "8.12.0",
    "at": "2026-12-14T14:09:05",
    "userName": "Josh Windsor"
+  },
+  {
+   "rating": 5,
+   "content": "A great bank never had any issues",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "5.69.0",
+   "at": "2026-12-15T16:08:34",
+   "userName": "Geoff Henry"
+  },
+  {
+   "rating": 4,
+   "content": "great app. it used to be my favourite. I used to love their UX/UI, however they are changing the UI to be closer to Revolut which I dislike their UI. I kept Monzo for this, and I wish they kept it closer to what they had initially and stop copying some bad revolut layout.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.13.0",
+   "at": "2026-12-15T15:26:46",
+   "userName": "Lydiane A"
+  },
+  {
+   "rating": 1,
+   "content": "Worst app ever",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-15T14:12:51",
+   "userName": "Z H"
+  },
+  {
+   "rating": 1,
+   "content": "Normally great, but recently the notification for a payment now has the balance showing as well. I don't want that and can't find a way to switch off. It's also really hard to report a problem if it doesn't fit into the multiple choice options which is very frustrating",
+   "thumbsUpCount": 1,
+   "reviewCreatedVersion": "8.13.0",
+   "at": "2026-12-15T09:29:12",
+   "userName": "c m"
+  },
+  {
+   "rating": 5,
+   "content": "great bank",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.13.0",
+   "at": "2026-12-15T07:04:17",
+   "userName": "Sam Jeffery"
   }
  ],
- "record_count": 1913,
- "last_fetch_utc": "2026-12-16T02:39:02.024958+00:00"
+ "record_count": 1918,
+ "last_fetch_utc": "2026-12-16T17:35:18.175421+00:00"
 }

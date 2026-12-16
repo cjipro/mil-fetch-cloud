@@ -16841,8 +16841,40 @@
    "reviewCreatedVersion": "3.77.0",
    "at": "2026-12-14T11:30:13",
    "userName": "Marina Rowley"
+  },
+  {
+   "rating": 1,
+   "content": "Why in the updated app has the ability to update the Balance Forecast with monthly credit card amounts been taken away? It now makes the Balance Forecast completely useless. Can someone at HSBC explain why?",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-15T17:30:32",
+   "userName": "Richard Guillaume"
+  },
+  {
+   "rating": 5,
+   "content": "App easy to use and I'm able to do everything I need on here",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.76.30",
+   "at": "2026-12-15T16:47:17",
+   "userName": "Carole Milward"
+  },
+  {
+   "rating": 5,
+   "content": "fast service.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.3",
+   "at": "2026-12-15T11:55:25",
+   "userName": "Gintaras Zaboras"
+  },
+  {
+   "rating": 5,
+   "content": "belter app n bank no worries for transfer monzo or others anytime",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-15T02:58:30",
+   "userName": "Jay Taggs"
   }
  ],
- "record_count": 2105,
- "last_fetch_utc": "2026-12-16T02:38:58.805636+00:00"
+ "record_count": 2109,
+ "last_fetch_utc": "2026-12-16T17:35:15.972874+00:00"
 }

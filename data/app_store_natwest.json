@@ -13425,8 +13425,40 @@
    "version": "7.56.0",
    "date": "2026-12-12T12:35:35-07:00",
    "author": "Bsmksy"
+  },
+  {
+   "rating": 5,
+   "title": "So easy to use",
+   "review": "I think this App is well thought out, I am 81 and I find it so easy to use",
+   "version": "7.73.1",
+   "date": "2026-12-14T11:20:16-07:00",
+   "author": "frasue"
+  },
+  {
+   "rating": 5,
+   "title": "Great App",
+   "review": "Thanks for really trying to keep up with all the new technology",
+   "version": "7.73.1",
+   "date": "2026-12-14T03:04:44-07:00",
+   "author": "Wonder Wendy Woo"
+  },
+  {
+   "rating": 1,
+   "title": "Bad update",
+   "review": "This latest update doesn\u2019t work correctly. When you select an account on the left, the right hand panel with the account details and statement doesn\u2019t update. Please sort this out, it\u2019s a very bad update. If you\u2019re reading this review, stay on the old version for now, and don\u2019t update because this is bad.",
+   "version": "7.73.1",
+   "date": "2026-12-14T02:12:34-07:00",
+   "author": "Tony-iPad"
+  },
+  {
+   "rating": 5,
+   "title": "The best bank thank you\ud83d\udc4f\ud83d\udc4f\ud83d\udc4f",
+   "review": "Miami\ud83c\udfd6\ufe0f",
+   "version": "7.73.1",
+   "date": "2026-12-13T22:32:13-07:00",
+   "author": "Miami\ud83c\udfd6\ufe0f"
   }
  ],
- "record_count": 1678,
- "last_fetch_utc": "2026-12-15T02:42:48.744690+00:00"
+ "record_count": 1682,
+ "last_fetch_utc": "2026-12-16T17:35:10.295389+00:00"
 }

@@ -17001,8 +17001,64 @@
    "reviewCreatedVersion": "07.73.0000.49626.0",
    "at": "2026-12-14T06:15:53",
    "userName": "Thomas Setterington"
+  },
+  {
+   "rating": 3,
+   "content": "Keeps crashing",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-15T17:07:31",
+   "userName": "casper johnston"
+  },
+  {
+   "rating": 5,
+   "content": "not good",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-15T16:54:43",
+   "userName": "Pat Corkish"
+  },
+  {
+   "rating": 1,
+   "content": "Fails at the first step I cannot log into the app - every time I get to the step where I'm supposed to receive a SMS code it never arrives - this issue has persisted over several devices and years, every so often I re download to see if it's fixed and in a shock to absolutely no one; No, it hasn't.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-15T16:12:01",
+   "userName": "Harvey M"
+  },
+  {
+   "rating": 3,
+   "content": "it's ok, a bit messy and a little confusing",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-15T10:01:56",
+   "userName": "David Garthwaite"
+  },
+  {
+   "rating": 1,
+   "content": "App no longer works on Samsung Galaxy S10+",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-15T08:53:33",
+   "userName": "S Rohan"
+  },
+  {
+   "rating": 1,
+   "content": "not happy with the biometric requirements to be able to make payments. my fingerprint is already logged on my phone, but NatWest want to store my image and voice on a third party storage facility. Absolutely not! When your systems get hacked, what am I to use to prove my identity then! Way to intrusive.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-15T08:08:26",
+   "userName": "Howard Gunn"
+  },
+  {
+   "rating": 1,
+   "content": "It works fine until you decide to buy a new phone then it's a nightmare, you can't get authenticated and login on your new phone even if you provide all the details, I'm not able to set up biometric approval and there's no explanation why, I have a credit card delivered to my old address because I can't login and update my address and I just saw in my credit report in Experian that someone has spent over \u00a3 8000 with the credit card that was sent to my old address, basically I'm getting stolen.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-15T03:32:44",
+   "userName": "Leo M"
   }
  ],
- "record_count": 2125,
- "last_fetch_utc": "2026-12-16T02:38:54.723016+00:00"
+ "record_count": 2132,
+ "last_fetch_utc": "2026-12-16T17:35:11.486199+00:00"
 }

@@ -57777,8 +57777,144 @@
    "reviewCreatedVersion": null,
    "at": "2026-12-14T07:45:46",
    "userName": "Natasa Bandyova"
+  },
+  {
+   "rating": 1,
+   "content": "Rubbish.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-15T17:22:34",
+   "userName": "Lou Hayton"
+  },
+  {
+   "rating": 5,
+   "content": "fantastic ,fast and reliable ,it keeps me informed and is so simple to use.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-15T17:20:22",
+   "userName": "Mark Brussalis"
+  },
+  {
+   "rating": 4,
+   "content": "Good",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "197.05",
+   "at": "2026-12-15T17:14:42",
+   "userName": "David Mcvey"
+  },
+  {
+   "rating": 5,
+   "content": "very good app",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-15T17:07:53",
+   "userName": "abbas new"
+  },
+  {
+   "rating": 1,
+   "content": "So many glitches! Worst banking app I've used!",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-15T16:55:29",
+   "userName": "Katrina Coles"
+  },
+  {
+   "rating": 5,
+   "content": "Quick and easy with total confidence.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-15T16:41:41",
+   "userName": "Helga Petch"
+  },
+  {
+   "rating": 4,
+   "content": "Reasonably easy to navigate",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-15T15:12:29",
+   "userName": "Paul P"
+  },
+  {
+   "rating": 5,
+   "content": "clear and easy to use very pleased",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-15T14:28:40",
+   "userName": "Cheryl \u201cChells\u201d Spinks"
+  },
+  {
+   "rating": 5,
+   "content": "everything I need can be done with this app. very highly recommend.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-15T13:59:28",
+   "userName": "William"
+  },
+  {
+   "rating": 5,
+   "content": "I am satisfy from the lloyds Bank app thanks",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "188.09",
+   "at": "2026-12-15T12:37:12",
+   "userName": "Mani prasad Rai"
+  },
+  {
+   "rating": 5,
+   "content": "quite easy to use, maybe make it abit more user friendly.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-15T12:09:18",
+   "userName": "Suzanne Llewellyn"
+  },
+  {
+   "rating": 5,
+   "content": "Easyl",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-15T11:20:42",
+   "userName": "Vic Staples"
+  },
+  {
+   "rating": 1,
+   "content": "Would prefer to select zero star rating. Unable to access the app. Tried deleting the cache, reinstalling the app, only once have I not received the 'we are having technical difficulties, try again or later' message. Have been migrated from Halifax which was a fast slick and faultless app. Lloyds is offering a terrible user experience with an app not fit for purpose.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-15T11:06:05",
+   "userName": "Conrad Arbuckle"
+  },
+  {
+   "rating": 3,
+   "content": "hit and miss logging in. the Halifax app was much better",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-15T10:41:46",
+   "userName": "Kirstin Beswick"
+  },
+  {
+   "rating": 5,
+   "content": "good and having fun and enjoying it",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-15T08:44:31",
+   "userName": "Sheinaaz Budhwani"
+  },
+  {
+   "rating": 1,
+   "content": "1 star because it is impossible to get past AI to talk to someone when it doesn't understand what you're trying to solve. Tried around 6 times with no success. Good job I have an alternative card to use. Maybe time to change card use.",
+   "thumbsUpCount": 1,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-15T08:36:51",
+   "userName": "Aa Pp"
+  },
+  {
+   "rating": 3,
+   "content": "keeps changing specified account names back to standard eg :instant saver\". tried turning on notifications for weeks and it just says it cant and if I type feedback it says it cant find it!",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-15T08:27:59",
+   "userName": "Sarah Chalk"
   }
  ],
- "record_count": 7222,
- "last_fetch_utc": "2026-12-16T02:38:56.216681+00:00"
+ "record_count": 7239,
+ "last_fetch_utc": "2026-12-16T17:35:13.833357+00:00"
 }
