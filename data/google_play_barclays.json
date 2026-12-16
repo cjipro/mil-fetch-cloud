@@ -31145,8 +31145,64 @@
    "reviewCreatedVersion": "8.31.1",
    "at": "2026-12-13T07:16:20",
    "userName": "Greg X"
+  },
+  {
+   "rating": 4,
+   "content": "it needs dark mode",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-15T01:10:09",
+   "userName": "Terry East"
+  },
+  {
+   "rating": 5,
+   "content": "Great services",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-14T18:59:03",
+   "userName": "Obinna Okoronkwo"
+  },
+  {
+   "rating": 5,
+   "content": "great service",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-14T15:15:12",
+   "userName": "Kathleen Curley"
+  },
+  {
+   "rating": 4,
+   "content": "good app",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.30.2",
+   "at": "2026-12-14T14:36:45",
+   "userName": "Dipika Patel"
+  },
+  {
+   "rating": 5,
+   "content": "quick",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-14T12:12:54",
+   "userName": "Robert McCartan"
+  },
+  {
+   "rating": 3,
+   "content": "Excellent app. In my experience the best most secure banking app out there. I don't like the new look though. its more cluttered and there is too much on each screen. Also the font was easier on the eye before and its not as pleasant now.",
+   "thumbsUpCount": 24,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-14T09:41:28",
+   "userName": "Aaron Chaim David"
+  },
+  {
+   "rating": 5,
+   "content": "really easy to use very interactive",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-14T09:40:14",
+   "userName": "Simon Greenwood"
   }
  ],
- "record_count": 3893,
- "last_fetch_utc": "2026-12-15T02:43:01.660026+00:00"
+ "record_count": 3900,
+ "last_fetch_utc": "2026-12-16T02:39:07.380110+00:00"
 }

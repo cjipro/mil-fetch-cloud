@@ -16817,8 +16817,32 @@
    "reviewCreatedVersion": "3.77.0",
    "at": "2026-12-12T22:25:12",
    "userName": "Neil Squires"
+  },
+  {
+   "rating": 5,
+   "content": "Always been there when i need them.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-14T23:54:29",
+   "userName": "Paul Wood"
+  },
+  {
+   "rating": 3,
+   "content": "Haphazard functionally. This time the cheque deposit process simply would not work. Took about 50 photos and none were accepted. App said to deposit at a branch several times during this... Great advice, except that all the local branches have closed over the last few years",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-14T13:49:45",
+   "userName": "Richard N"
+  },
+  {
+   "rating": 5,
+   "content": "App very easy to use",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-14T11:30:13",
+   "userName": "Marina Rowley"
   }
  ],
- "record_count": 2102,
- "last_fetch_utc": "2026-12-15T02:42:55.618711+00:00"
+ "record_count": 2105,
+ "last_fetch_utc": "2026-12-16T02:38:58.805636+00:00"
 }
