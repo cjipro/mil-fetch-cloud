@@ -31273,8 +31273,64 @@
    "reviewCreatedVersion": "8.31.1",
    "at": "2026-12-15T04:20:17",
    "userName": "claire sowden"
+  },
+  {
+   "rating": 1,
+   "content": "Barclays response also deserves zero star, it was obviously written by someone on their social media team rather than the development team. Suggesting they'll take comments into account for future versions is counterproductive. Why not ask for comments before changing anything or we'll face the same situation with the next version. Contrary to your suggestion, I am running the latest version and always do. Lastly, your response did not address the issue of the lack of Android tablet support",
+   "thumbsUpCount": 2,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-16T13:17:43",
+   "userName": "David Stamp"
+  },
+  {
+   "rating": 5,
+   "content": "quite easy to use",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-16T13:12:44",
+   "userName": "kieron munnelly"
+  },
+  {
+   "rating": 1,
+   "content": "I'm really not liking the new update. 1. You have to go into View all transactions to see each day separately. 2. There's no balance at the end of each day anymore. 3. Pending transactions are not at the top anymore. They're mixed in with the day the payment was originally made which is really annoying. 4. You can't log out from within the accounts, you have to go back to the home page which again is really annoying. PLEASE go back to the previous version!",
+   "thumbsUpCount": 6,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-16T10:32:22",
+   "userName": "Wendy M"
+  },
+  {
+   "rating": 2,
+   "content": "Updating this review as the latest update has removed the ability to see the daily balance in the app. Making it difficult to track spending.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-16T10:26:18",
+   "userName": "Louise Jones"
+  },
+  {
+   "rating": 5,
+   "content": "Great app, very efficient",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-16T06:47:01",
+   "userName": "Anwar Shafi"
+  },
+  {
+   "rating": 1,
+   "content": "I've been a Barclays customer for nearly 20 years and using their App from the dawn of time. Recent updates to the transactions view has completely ruined the experience now. The endless scrolling that's now required to identify transactions is ridiculous. Why does each single entry take up so much screen real estate, its absurd. It's much harder now to see what dates transactions were made on and the fact we have to click into an entry to see what our balance would have been is a joke.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-16T01:54:52",
+   "userName": "Anthony Lewis"
+  },
+  {
+   "rating": 3,
+   "content": "72 hour cooling off for turning off restaurant and takeaway in card control should be considered",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-15T20:03:04",
+   "userName": "Charlie"
   }
  ],
- "record_count": 3909,
- "last_fetch_utc": "2026-12-16T17:35:23.162148+00:00"
+ "record_count": 3916,
+ "last_fetch_utc": "2026-12-17T13:46:33.135487+00:00"
 }

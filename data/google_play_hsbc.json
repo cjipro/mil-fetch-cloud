@@ -16873,8 +16873,48 @@
    "reviewCreatedVersion": "3.77.0",
    "at": "2026-12-15T02:58:30",
    "userName": "Jay Taggs"
+  },
+  {
+   "rating": 2,
+   "content": "too too unlike website.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-16T08:58:44",
+   "userName": "Neil Goodall"
+  },
+  {
+   "rating": 5,
+   "content": "\ud83d\udc4d",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-16T07:19:41",
+   "userName": "Jane"
+  },
+  {
+   "rating": 5,
+   "content": "good",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-16T06:01:53",
+   "userName": "William"
+  },
+  {
+   "rating": 5,
+   "content": "loved the cheque upload option",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-16T01:10:31",
+   "userName": "Rob Kellock"
+  },
+  {
+   "rating": 5,
+   "content": "never have an issue with sending or receiving money. I can set up as many saving accounts as I like and move money between them .it was quick and easy to have my cards replaced when broken and stopped when misplaced. and i use the notifications and see straight away any payments , in or out my account. I've used the service for years with no problems",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-16T00:59:39",
+   "userName": "mykl1980"
   }
  ],
- "record_count": 2109,
- "last_fetch_utc": "2026-12-16T17:35:15.972874+00:00"
+ "record_count": 2114,
+ "last_fetch_utc": "2026-12-17T13:46:28.313645+00:00"
 }
