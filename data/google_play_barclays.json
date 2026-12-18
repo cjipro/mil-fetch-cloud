@@ -31329,8 +31329,88 @@
    "reviewCreatedVersion": "8.31.1",
    "at": "2026-12-15T20:03:04",
    "userName": "Charlie"
+  },
+  {
+   "rating": 5,
+   "content": "i just wish you could make it easier to get in touch with you XXX",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.30.2",
+   "at": "2026-12-17T13:15:55",
+   "userName": "Douglas Alexander"
+  },
+  {
+   "rating": 5,
+   "content": "really simple to use",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-17T11:34:12",
+   "userName": "Yunus Mussa"
+  },
+  {
+   "rating": 1,
+   "content": "I have tried to log into my account but once I put my personal details in it just asks for the pin again. this has been happening for over a month. I've tried again and again and it's useless. Please can you fix this, I just want to log into my account and pay off my Amazon debt!",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-17T10:36:20",
+   "userName": "Harriet G"
+  },
+  {
+   "rating": 5,
+   "content": "Grear service",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-17T09:08:20",
+   "userName": "Lee Harrison"
+  },
+  {
+   "rating": 5,
+   "content": "all good thanks",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-17T09:05:21",
+   "userName": "Andy Finer"
+  },
+  {
+   "rating": 1,
+   "content": "stopped working on android it did this a while ago. took me ages to be able to reload the app and get it working again but now its stopped working again. gives me the log on screen then I use biometrics to access the app and it just shows me the blue loading square and doesnt load. absolute waste of time and so frustrating",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-17T06:05:59",
+   "userName": "Sam Gonzalez"
+  },
+  {
+   "rating": 3,
+   "content": "New font hard to read, far too small. balance flies about every time you open the app. White is too bright, and font to thin/small, no dark mode support. Transactions are now harder to monitor., was better prior to the latest update",
+   "thumbsUpCount": 112,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-17T02:18:50",
+   "userName": "Robert Brighouse"
+  },
+  {
+   "rating": 1,
+   "content": "it doesn't show me the original version. for example , I should be able to see my mortgage property value. but it doesn't show that.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-17T01:36:28",
+   "userName": "Akhil Joseph"
+  },
+  {
+   "rating": 5,
+   "content": "smoth and reliable",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-16T15:42:58",
+   "userName": "Aleck Hann"
+  },
+  {
+   "rating": 1,
+   "content": "rubbish",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-16T15:41:48",
+   "userName": "ken benson-clarke"
   }
  ],
- "record_count": 3916,
- "last_fetch_utc": "2026-12-17T13:46:33.135487+00:00"
+ "record_count": 3926,
+ "last_fetch_utc": "2026-12-18T13:22:48.125309+00:00"
 }

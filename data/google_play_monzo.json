@@ -15361,8 +15361,32 @@
    "reviewCreatedVersion": "8.13.0",
    "at": "2026-12-15T22:57:01",
    "userName": "Ravi Singh"
+  },
+  {
+   "rating": 5,
+   "content": "i love it",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.7.0",
+   "at": "2026-12-17T04:24:35",
+   "userName": "Muhammad Abdullah"
+  },
+  {
+   "rating": 2,
+   "content": "The UI is way too complicated and difficult to find things, they keep moving things around.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.12.0",
+   "at": "2026-12-16T19:50:38",
+   "userName": "Fredrik Smith"
+  },
+  {
+   "rating": 5,
+   "content": "Banking App, easy to use, the design is very human.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.12.0",
+   "at": "2026-12-16T16:12:22",
+   "userName": "Ste H"
   }
  ],
- "record_count": 1920,
- "last_fetch_utc": "2026-12-17T13:46:30.089293+00:00"
+ "record_count": 1923,
+ "last_fetch_utc": "2026-12-18T13:22:44.678921+00:00"
 }

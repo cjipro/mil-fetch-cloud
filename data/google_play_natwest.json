@@ -17081,8 +17081,48 @@
    "reviewCreatedVersion": "07.73.0000.49626.0",
    "at": "2026-12-15T18:47:26",
    "userName": "Iria Allen"
+  },
+  {
+   "rating": 5,
+   "content": "Love the mobile app so easy to use",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-17T09:22:54",
+   "userName": "Joanne Clasper"
+  },
+  {
+   "rating": 5,
+   "content": "easy to use.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-17T07:16:56",
+   "userName": "jock stew"
+  },
+  {
+   "rating": 5,
+   "content": "Great App",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-16T16:05:22",
+   "userName": "Laur Hawkes"
+  },
+  {
+   "rating": 1,
+   "content": "Still no pull down to refresh? I need to log out and back in to access the money that just arrived in my account? What year is this, 2000? This is basic stuff. And why does a bank app need 622 MB of storage? There is no possible justification for that. No other bank app is that big. Please feed all of this back to your developers.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-16T15:10:05",
+   "userName": "Ren\u00e9 van Buuren"
+  },
+  {
+   "rating": 2,
+   "content": "still searching for how to find statements..... Typical reply (see below) which only demonstrates a further lack of customer empathy. instead of giving the customer the job of sorting it out by giving them the responsibility to go elsewhere, why not simply explain in your reply where the heck the statements are?",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.72.0000.46402.0",
+   "at": "2026-12-16T13:49:55",
+   "userName": "Mike Whitehouse"
   }
  ],
- "record_count": 2135,
- "last_fetch_utc": "2026-12-17T13:46:18.431621+00:00"
+ "record_count": 2140,
+ "last_fetch_utc": "2026-12-18T13:22:39.759401+00:00"
 }

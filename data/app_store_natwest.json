@@ -13505,8 +13505,40 @@
    "version": "7.73.1",
    "date": "2026-12-15T05:34:08-07:00",
    "author": "say-it-as-is31"
+  },
+  {
+   "rating": 5,
+   "title": "Nat west banking",
+   "review": "Very informative and easy app to use",
+   "version": "7.73.1",
+   "date": "2026-12-17T00:43:50-07:00",
+   "author": "little delboy"
+  },
+  {
+   "rating": 5,
+   "title": "NatWest",
+   "review": "I love my account thank you",
+   "version": "7.73.1",
+   "date": "2026-12-16T21:57:36-07:00",
+   "author": "Emily H-T"
+  },
+  {
+   "rating": 1,
+   "title": "Close branches and Cheque scanning does not work!!",
+   "review": "Awful app. Our branch like many others has been forced to close. When we NEED to deposit a cheque the scanning in the app failed ten times. I give up!!",
+   "version": "7.73.1",
+   "date": "2026-12-16T05:32:31-07:00",
+   "author": "onkyostink"
+  },
+  {
+   "rating": 5,
+   "title": "Payment",
+   "review": "Excellently",
+   "version": "7.73.1",
+   "date": "2026-12-16T02:36:59-07:00",
+   "author": "Gownder"
   }
  ],
- "record_count": 1688,
- "last_fetch_utc": "2026-12-17T13:46:11.275422+00:00"
+ "record_count": 1692,
+ "last_fetch_utc": "2026-12-18T13:22:38.952577+00:00"
 }
