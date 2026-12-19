@@ -17121,8 +17121,40 @@
    "reviewCreatedVersion": "07.72.0000.46402.0",
    "at": "2026-12-16T13:49:55",
    "userName": "Mike Whitehouse"
+  },
+  {
+   "rating": 1,
+   "content": "The menu is awful, trying to find a simple thing like changing how much you pay is diabolical. Trying to pay off , say \u00a3100 is not as simple as putting in your debit card and paying it. This app needs a major overhaul, perhaps speak to people who actually have to use it on a monthly basis.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-18T09:14:33",
+   "userName": "Freckles 247"
+  },
+  {
+   "rating": 5,
+   "content": "The Natwest Mobile App is easy to use and quick to transfer money. I like it",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-18T07:08:31",
+   "userName": "Asfak Sheikh"
+  },
+  {
+   "rating": 2,
+   "content": "Had to drop the rating. This app needs to go on a serious diet. It used to be great, but it is now full of options and advertising I don't need. The core day to day functions are buried deep.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-18T06:54:30",
+   "userName": "Russ Sommer"
+  },
+  {
+   "rating": 5,
+   "content": "very secure",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-17T19:59:54",
+   "userName": "Paul Alexander"
   }
  ],
- "record_count": 2140,
- "last_fetch_utc": "2026-12-18T13:22:39.759401+00:00"
+ "record_count": 2144,
+ "last_fetch_utc": "2026-12-19T12:46:13.495577+00:00"
 }

@@ -16929,8 +16929,56 @@
    "reviewCreatedVersion": "3.77.0",
    "at": "2026-12-16T15:01:13",
    "userName": "Greg"
+  },
+  {
+   "rating": 5,
+   "content": "easy to use",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-18T10:46:13",
+   "userName": "joseph thomas"
+  },
+  {
+   "rating": 5,
+   "content": "very good bank no problems with them been with them since the 80s when it was midland bank",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-18T09:59:26",
+   "userName": "David"
+  },
+  {
+   "rating": 5,
+   "content": "easy to use to make any transaction",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.3",
+   "at": "2026-12-18T06:37:04",
+   "userName": "Sue Jones"
+  },
+  {
+   "rating": 1,
+   "content": "1) you can do half of the operations on the app, half on the website. No where you can do everything. 2) App is totally user unfriendly. Can't screenshot a payment receipt or download a receipt. is my money or yours? 3) Chat support feature is cumbersome, no support on Investment accounts the chat deals only with savings pokr",
+   "thumbsUpCount": 11,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-17T20:25:03",
+   "userName": "Marco Laino"
+  },
+  {
+   "rating": 4,
+   "content": "ok",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-17T17:01:40",
+   "userName": "Alessandro Grechi"
+  },
+  {
+   "rating": 2,
+   "content": "not 100% reliable!",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-17T16:06:06",
+   "userName": "Tracey Furneaux"
   }
  ],
- "record_count": 2116,
- "last_fetch_utc": "2026-12-18T13:22:43.224933+00:00"
+ "record_count": 2122,
+ "last_fetch_utc": "2026-12-19T12:46:17.370847+00:00"
 }

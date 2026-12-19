@@ -31409,8 +31409,96 @@
    "reviewCreatedVersion": "8.31.1",
    "at": "2026-12-16T15:41:48",
    "userName": "ken benson-clarke"
+  },
+  {
+   "rating": 1,
+   "content": "[Edited] So they've removed running balance from the account view. Faster app but if it doesn't have the information I need, what's the point! Moving it behind a further click ceases to be a running balance (hence you've changed the name). I know UX want it to look more barebones and I guess they finally got their way - I assume A/B testing was discounted. It's frustrating to feel forced to move banks due to the bank removing functionality - learn from Sonos!",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-18T12:25:30",
+   "userName": "Simon Martin"
+  },
+  {
+   "rating": 2,
+   "content": "It's been changed so you cannot see your balance after each transaction action. Use to be much better how it was",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-18T12:16:58",
+   "userName": "Mark Tollervey"
+  },
+  {
+   "rating": 5,
+   "content": "Clear and easy to use",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-18T12:14:32",
+   "userName": "Yasmine Smith"
+  },
+  {
+   "rating": 1,
+   "content": "can't add debit card to make a payment keeps staying red and saying only 16 numbers and uk card which it is and I have typed in carefully about 10 times. trying to make payments throughout month so don't want to set up DD please fix",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-18T11:52:58",
+   "userName": "Kas"
+  },
+  {
+   "rating": 5,
+   "content": "Good and easy",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-18T09:51:18",
+   "userName": "Jim Bourne"
+  },
+  {
+   "rating": 1,
+   "content": "since update theres no running total you have to click each and every transaction to view balance after transaction. When is this coming back?",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-18T09:34:38",
+   "userName": "Brian Prentice"
+  },
+  {
+   "rating": 5,
+   "content": "nice and simple to use",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-18T07:09:47",
+   "userName": "jason sleigh"
+  },
+  {
+   "rating": 4,
+   "content": "good app...no problems...easy use....",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-18T02:34:56",
+   "userName": "Harry Ballard"
+  },
+  {
+   "rating": 5,
+   "content": "need more banks local",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-18T00:39:18",
+   "userName": "Tony"
+  },
+  {
+   "rating": 1,
+   "content": "latest version won't load on Samsung Galaxy Laptop currently loaded version will not let me in UNLESS I update!! Insufficient forward planning and implementation",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-17T21:50:02",
+   "userName": "Alan Wright"
+  },
+  {
+   "rating": 5,
+   "content": "Update after reply: Thank you for your response Tom, however, I still do not see any balance, either for each transaction or end of day. It seems there are a lot of other users who also want this brought back.",
+   "thumbsUpCount": 4,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-17T13:56:54",
+   "userName": "Alan Balmer"
   }
  ],
- "record_count": 3926,
- "last_fetch_utc": "2026-12-18T13:22:48.125309+00:00"
+ "record_count": 3937,
+ "last_fetch_utc": "2026-12-19T12:46:22.568402+00:00"
 }

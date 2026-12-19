@@ -15385,8 +15385,72 @@
    "reviewCreatedVersion": "8.12.0",
    "at": "2026-12-16T16:12:22",
    "userName": "Ste H"
+  },
+  {
+   "rating": 1,
+   "content": "Was asked to update account again last night and this morning I can't access it again!",
+   "thumbsUpCount": 1,
+   "reviewCreatedVersion": "8.9.0",
+   "at": "2026-12-18T06:22:44",
+   "userName": "Gail Gibson"
+  },
+  {
+   "rating": 5,
+   "content": "Monzo is great. I love how easy it is to use.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "6.33.1",
+   "at": "2026-12-17T20:56:38",
+   "userName": "Janise Murray"
+  },
+  {
+   "rating": 5,
+   "content": "Best bank by a thousand mile. User friendly, great banking service with excellent customer service.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.13.0",
+   "at": "2026-12-17T19:49:10",
+   "userName": "Great Ehizogie"
+  },
+  {
+   "rating": 5,
+   "content": "good app gave me a hummer",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.13.0",
+   "at": "2026-12-17T19:25:17",
+   "userName": "Rhys Ortega"
+  },
+  {
+   "rating": 5,
+   "content": "reliable",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.13.0",
+   "at": "2026-12-17T19:21:26",
+   "userName": "Chukwuemeka Udeh"
+  },
+  {
+   "rating": 5,
+   "content": "great Bank",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.13.0",
+   "at": "2026-12-17T18:51:26",
+   "userName": "David Mcnichol"
+  },
+  {
+   "rating": 5,
+   "content": "coolest Bank",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.13.0",
+   "at": "2026-12-17T18:33:30",
+   "userName": "Adeniyi Adegbolagun (Pharm Neeye)"
+  },
+  {
+   "rating": 5,
+   "content": "absolutely love monzo banked with them for years \u2764\ufe0f\u2764\ufe0f",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.13.0",
+   "at": "2026-12-17T16:09:02",
+   "userName": "brooke bennett"
   }
  ],
- "record_count": 1923,
- "last_fetch_utc": "2026-12-18T13:22:44.678921+00:00"
+ "record_count": 1931,
+ "last_fetch_utc": "2026-12-19T12:46:18.981805+00:00"
 }

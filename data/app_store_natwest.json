@@ -13537,8 +13537,40 @@
    "version": "7.73.1",
    "date": "2026-12-16T02:36:59-07:00",
    "author": "Gownder"
+  },
+  {
+   "rating": 5,
+   "title": "Quick Transfer",
+   "review": "The Bank app made it easy to transfer money to different accounts.",
+   "version": "7.73.1",
+   "date": "2026-12-18T00:26:33-07:00",
+   "author": "MikeEirwen"
+  },
+  {
+   "rating": 5,
+   "title": "Very good",
+   "review": "Great bank",
+   "version": "7.73.1",
+   "date": "2026-12-17T13:01:49-07:00",
+   "author": "Rajiv Sudera"
+  },
+  {
+   "rating": 1,
+   "title": "Terrible bank and comms",
+   "review": "30 years of loyalty rewarded by a closed account because I no longer fit their profile.\nEnjoying the brilliance of Monzo, instant comms and feedback and excellent service.",
+   "version": "7.73.1",
+   "date": "2026-12-17T02:56:11-07:00",
+   "author": "Poor banking service is taken"
+  },
+  {
+   "rating": 5,
+   "title": "Easy to use",
+   "review": "Nat west banking app easy to use",
+   "version": "7.73.1",
+   "date": "2026-12-17T02:28:03-07:00",
+   "author": "Jacob Musyoki"
   }
  ],
- "record_count": 1692,
- "last_fetch_utc": "2026-12-18T13:22:38.952577+00:00"
+ "record_count": 1696,
+ "last_fetch_utc": "2026-12-19T12:46:12.821714+00:00"
 }
