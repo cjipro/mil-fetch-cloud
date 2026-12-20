@@ -17153,8 +17153,72 @@
    "reviewCreatedVersion": "07.73.0000.49626.0",
    "at": "2026-12-17T19:59:54",
    "userName": "Paul Alexander"
+  },
+  {
+   "rating": 1,
+   "content": "isn't working so can't authorise payments. trying to go through the website ends up diverting to app for facial I.d verification... nonsense processes leaving me unable to make purchases with my own money",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-19T10:44:33",
+   "userName": "Tom Riding"
+  },
+  {
+   "rating": 5,
+   "content": "Excellent.Up to date and detailed.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-19T09:56:51",
+   "userName": "Dave Nicolle"
+  },
+  {
+   "rating": 4,
+   "content": "excellent",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-19T09:19:55",
+   "userName": "green sky"
+  },
+  {
+   "rating": 2,
+   "content": "Keeps freezing and then the phone turns off completely for a restart! On the latest Android.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-19T08:16:29",
+   "userName": "Gerard Harbinson"
+  },
+  {
+   "rating": 4,
+   "content": "easy to do, hard to find how to do",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-19T08:04:04",
+   "userName": "S J Finnerty"
+  },
+  {
+   "rating": 2,
+   "content": "App logs me out when trying to make payment. Works after logging in again. frustrating. also always have to guess where certain functions are. could be laid out better.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-19T06:29:22",
+   "userName": "Tawaz UK"
+  },
+  {
+   "rating": 5,
+   "content": "easy to use to check balance and spending",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-18T20:29:33",
+   "userName": "Ron Walker"
+  },
+  {
+   "rating": 5,
+   "content": "is v good \ud83d\ude0a",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-18T14:09:59",
+   "userName": "Garner Stanley"
   }
  ],
- "record_count": 2144,
- "last_fetch_utc": "2026-12-19T12:46:13.495577+00:00"
+ "record_count": 2152,
+ "last_fetch_utc": "2026-12-20T12:52:24.560757+00:00"
 }

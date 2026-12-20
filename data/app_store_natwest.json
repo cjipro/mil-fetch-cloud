@@ -13569,8 +13569,48 @@
    "version": "7.73.1",
    "date": "2026-12-17T02:28:03-07:00",
    "author": "Jacob Musyoki"
+  },
+  {
+   "rating": 1,
+   "title": "Too Nosy",
+   "review": "Don\u2019t like the app \nDon\u2019t like having to approve in app \nIt\u2019s my money, I will buy what I want",
+   "version": "7.73.1",
+   "date": "2026-12-18T13:11:23-07:00",
+   "author": "nickname1@22756874"
+  },
+  {
+   "rating": 3,
+   "title": "My banking app",
+   "review": "My chip and pin is not working.",
+   "version": "7.73.1",
+   "date": "2026-12-18T08:43:39-07:00",
+   "author": "pest120"
+  },
+  {
+   "rating": 5,
+   "title": "Easy to use",
+   "review": "So easy to use quick and easy operation",
+   "version": "7.73.1",
+   "date": "2026-12-18T05:26:33-07:00",
+   "author": "Lenny2021"
+  },
+  {
+   "rating": 5,
+   "title": "Transfers",
+   "review": "Ease of transferring between accounts. Online account very user friendly.",
+   "version": "7.73.1",
+   "date": "2026-12-18T05:00:59-07:00",
+   "author": "Kinty1958"
+  },
+  {
+   "rating": 1,
+   "title": "Frustrating",
+   "review": "Cannot set up joint account. Have contacted all relevant parties, still not sorted. As a customer for over 40 years, I am far from happy and will be considering who I continue to bank with",
+   "version": "7.73.1",
+   "date": "2026-12-18T04:49:28-07:00",
+   "author": "Nichola N"
   }
  ],
- "record_count": 1696,
- "last_fetch_utc": "2026-12-19T12:46:12.821714+00:00"
+ "record_count": 1701,
+ "last_fetch_utc": "2026-12-20T12:52:23.866325+00:00"
 }
