@@ -31625,8 +31625,80 @@
    "reviewCreatedVersion": "8.31.1",
    "at": "2026-12-18T12:54:15",
    "userName": "Remi C"
+  },
+  {
+   "rating": 5,
+   "content": "Efficient and prompt the app provides excellent service.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-20T15:29:19",
+   "userName": "Garth Hedley"
+  },
+  {
+   "rating": 2,
+   "content": "The update a few weeks back is a backward step. Pretty icons is not what we want. End of day balance and viewing more transactions without having to click request. Please change back or give a choice option in settings.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-20T13:59:23",
+   "userName": "Peter Frost"
+  },
+  {
+   "rating": 1,
+   "content": "The new layout is horrible, removing the balance after each transaction is not helpful and makes it very confusing. I've been thinking about leaving Barclays for a while one more reason now.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-20T12:07:16",
+   "userName": "Marla Favero"
+  },
+  {
+   "rating": 5,
+   "content": "excellent",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-19T21:19:48",
+   "userName": "Courtesy Oliver"
+  },
+  {
+   "rating": 2,
+   "content": "The chat input box forcibly disables autocorrect so using it is slow and a horrific chore. If you manage to get through the chatbots awful keyword matching and get the opportunity to talk to an agent, there are none available, so you're forced to call them, which I can't do due to a disability. There are no other communication options. If you switch to another app to copy something like a payee account id, the app completely closes out so you have to start again. You can send money, I guess.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-19T21:06:14",
+   "userName": "Connor Bell"
+  },
+  {
+   "rating": 4,
+   "content": "because my card did not work so my daughter had to pay",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-19T16:46:17",
+   "userName": "Neal Cotterell"
+  },
+  {
+   "rating": 1,
+   "content": "Stop saying to contact your support team, they have no solution to thousands of people on android you have no access via the app. The Barclays App has a bug. If you Install app, it lets you log in twice and after the that it gets stuck on loading screen. Only way to fix it, is to clear data or uninstall and reinstall. Talked to Barclays CS they couldn't fix it, Samsung confirmed its an issue with the Barclays app itself. 3 months without access now... Barclays are a joke.",
+   "thumbsUpCount": 8,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-19T14:30:09",
+   "userName": "Amish Patel"
+  },
+  {
+   "rating": 1,
+   "content": "Update. Opened the app, went through all the steps to create an account (again, for some reason), got a message saying I have successfully *cancelled*my Barclays Monbile Banking registration. Despite this I logged into the app and it worked well. Fought my way to the well-hidden option for paper statements, got kicked out and had to log in again. But it worked! Came here to update the review. Now it just hangs again! Abysmal. But at least I should now get statements despite the app?",
+   "thumbsUpCount": 1,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-19T14:23:59",
+   "userName": "Jon Page"
+  },
+  {
+   "rating": 5,
+   "content": "very happy with service",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-19T12:55:55",
+   "userName": "Barry Halliday"
   }
  ],
- "record_count": 3953,
- "last_fetch_utc": "2026-12-20T12:52:32.873889+00:00"
+ "record_count": 3962,
+ "last_fetch_utc": "2026-12-21T16:13:50.373235+00:00"
 }

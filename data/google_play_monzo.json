@@ -15505,8 +15505,48 @@
    "reviewCreatedVersion": "8.13.0",
    "at": "2026-12-18T16:35:15",
    "userName": "Sadiq Abubakar"
+  },
+  {
+   "rating": 5,
+   "content": "love this app",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.14.0",
+   "at": "2026-12-20T15:51:54",
+   "userName": "rachel brown"
+  },
+  {
+   "rating": 5,
+   "content": "Monzo app offers a clean and\u2060\u2060\u2060 modern interface that stands out\u2060 compared\u2060 to traditional high street banks.\u2060 Its intuitive design and streamlined\u2060\u2060 functionality make managing accounts,\u2060 transferring funds, and handling\u2060 transactions straightforward and\u2060\u2060\u2060 efficient. The perks and features\u2060 provided are great, interest rates as notso good. like that when the main app goes offline it shows a basic banking app. And if you are in a call monzo app will advise if they are calling, good for scams.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.14.0",
+   "at": "2026-12-20T15:00:08",
+   "userName": "Jacob"
+  },
+  {
+   "rating": 2,
+   "content": "No issue with them as a bank. But I'm really starting to dislike the app. Difficult to use & isn't intuitive. The Grow tab in particular is cluttered and very difficult to find anything on. I wouldn't consider switching to them as my main bank.",
+   "thumbsUpCount": 1,
+   "reviewCreatedVersion": "8.14.0",
+   "at": "2026-12-20T14:30:25",
+   "userName": "Mark Stonier"
+  },
+  {
+   "rating": 5,
+   "content": "Loving Monzo extra features to help me manage all my accounts",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.14.0",
+   "at": "2026-12-20T13:26:58",
+   "userName": "Grant Markham"
+  },
+  {
+   "rating": 5,
+   "content": "Monzo offers a new and unusual modern way of personal banking \u2b50",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.6.0",
+   "at": "2026-10-29T18:33:35",
+   "userName": "Hazel"
   }
  ],
- "record_count": 1938,
- "last_fetch_utc": "2026-12-20T12:52:29.601061+00:00"
+ "record_count": 1943,
+ "last_fetch_utc": "2026-12-21T16:13:45.856162+00:00"
 }
