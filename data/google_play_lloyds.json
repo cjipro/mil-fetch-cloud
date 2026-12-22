@@ -58673,8 +58673,104 @@
    "reviewCreatedVersion": "199.07",
    "at": "2026-12-19T13:15:41",
    "userName": "Neil Archer"
+  },
+  {
+   "rating": 5,
+   "content": "excellent, easy to use app",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "197.05",
+   "at": "2026-12-21T13:52:19",
+   "userName": "Dee Lawrence"
+  },
+  {
+   "rating": 5,
+   "content": "easy to navigate",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-21T13:26:47",
+   "userName": "Allyson Gill"
+  },
+  {
+   "rating": 2,
+   "content": "not as smooth as the Halifax was, drops out more",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "193.03",
+   "at": "2026-12-21T12:10:17",
+   "userName": "Simon Mallinson"
+  },
+  {
+   "rating": 5,
+   "content": "very good",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-21T11:42:16",
+   "userName": "Craig Fake"
+  },
+  {
+   "rating": 5,
+   "content": "Great app",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-21T10:17:51",
+   "userName": "mark pilling"
+  },
+  {
+   "rating": 1,
+   "content": "not good this bank and app without your permission money go out",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-21T09:40:04",
+   "userName": "Bilal khan"
+  },
+  {
+   "rating": 5,
+   "content": "quick and straightforward",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-21T09:15:29",
+   "userName": "Loco Morris"
+  },
+  {
+   "rating": 1,
+   "content": "I have been transferred to Lloyds from Halifax and the Lloyds app is useless when making external payments. The app doesn't load properly so the only way to make external payments is by debit card which takes longer fir merchants to process. Oh and I have to use my Halifax debit card that apparently no longer exists.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-21T06:01:29",
+   "userName": "William Shimmin"
+  },
+  {
+   "rating": 3,
+   "content": "generally ok, but could do better. Have lost the future payments feature that Halifax app offered which was very useful for planning and saving.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-21T05:20:28",
+   "userName": "Linda Walker"
+  },
+  {
+   "rating": 5,
+   "content": "Good",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "195.05",
+   "at": "2026-12-21T00:25:36",
+   "userName": "Darren Roelofse"
+  },
+  {
+   "rating": 5,
+   "content": "it's so wonderful to use Lloyds bank so far the best Bank in the west midlands especially Walsall",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-20T22:22:06",
+   "userName": "ODEHYE KOOMSON"
+  },
+  {
+   "rating": 5,
+   "content": "easy transition from Halifax.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-20T19:42:10",
+   "userName": "John Gibson"
   }
  ],
- "record_count": 7334,
- "last_fetch_utc": "2026-12-21T16:13:42.564646+00:00"
+ "record_count": 7346,
+ "last_fetch_utc": "2026-12-22T14:37:40.626945+00:00"
 }

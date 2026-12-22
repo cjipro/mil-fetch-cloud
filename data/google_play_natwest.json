@@ -17265,8 +17265,32 @@
    "reviewCreatedVersion": "07.73.0000.49626.0",
    "at": "2026-12-19T16:16:43",
    "userName": "J Holden"
+  },
+  {
+   "rating": 4,
+   "content": "pretty good",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-20T21:23:51",
+   "userName": "John Nee"
+  },
+  {
+   "rating": 5,
+   "content": "it is very easy to make transfers. it takes less than a seconds.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-20T19:30:10",
+   "userName": "Joshua Eze"
+  },
+  {
+   "rating": 5,
+   "content": "Not a west online banking, great quality\\nReally helpful uneasily understood to use",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.63.0000.24686.0",
+   "at": "2026-10-25T10:12:45",
+   "userName": "Kiran CraZy cat mOm"
   }
  ],
- "record_count": 2158,
- "last_fetch_utc": "2026-12-21T16:13:40.998949+00:00"
+ "record_count": 2161,
+ "last_fetch_utc": "2026-12-22T14:37:39.496308+00:00"
 }

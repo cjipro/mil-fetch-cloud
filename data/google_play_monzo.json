@@ -15545,8 +15545,32 @@
    "reviewCreatedVersion": "8.6.0",
    "at": "2026-10-29T18:33:35",
    "userName": "Hazel"
+  },
+  {
+   "rating": 3,
+   "content": "Ridiculous sending limits to crypto apps. Very backwards bank.",
+   "thumbsUpCount": 3,
+   "reviewCreatedVersion": "8.14.0",
+   "at": "2026-12-21T09:14:58",
+   "userName": "David Becket"
+  },
+  {
+   "rating": 5,
+   "content": "best bank around",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.14.0",
+   "at": "2026-12-20T22:18:42",
+   "userName": "Aaron Summerhayes"
+  },
+  {
+   "rating": 1,
+   "content": "Quick warning.. Consider very carefully before applying for a Monzo business account.. They will make you jump through multiple hoops along with submittin reams of documents and proof of identification... At the end of this you could be told that although you qualify, the application has been refused.. and give no reason for the refusal. There is no option to request the reason, or appeal.. Be careful.. I would recommend using Alica bank, or some other bank that works in a more structured manner",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.14.0",
+   "at": "2026-12-20T19:42:49",
+   "userName": "Paul Hazell"
   }
  ],
- "record_count": 1943,
- "last_fetch_utc": "2026-12-21T16:13:45.856162+00:00"
+ "record_count": 1946,
+ "last_fetch_utc": "2026-12-22T14:37:46.166722+00:00"
 }
