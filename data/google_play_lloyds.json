@@ -58769,8 +58769,128 @@
    "reviewCreatedVersion": "199.07",
    "at": "2026-12-20T19:42:10",
    "userName": "John Gibson"
+  },
+  {
+   "rating": 5,
+   "content": "easy and quick",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-22T14:06:38",
+   "userName": "Daniel Higgins"
+  },
+  {
+   "rating": 4,
+   "content": "Easy and intuitive.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-22T12:23:02",
+   "userName": "Morris Helm"
+  },
+  {
+   "rating": 5,
+   "content": "good",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-22T12:19:40",
+   "userName": "Kanukuntla Aravind"
+  },
+  {
+   "rating": 5,
+   "content": "Excellent app. Easy to use.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-22T12:01:00",
+   "userName": "Bernadette Smith"
+  },
+  {
+   "rating": 1,
+   "content": "Worst banking app I have ever used. everytime I login there is a pop-up trying to make me sign up for something. It is so inconveinent when I need to just check my god dman banking.",
+   "thumbsUpCount": 1,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-22T11:34:05",
+   "userName": "Phoenix _Red"
+  },
+  {
+   "rating": 2,
+   "content": "I was forced to move to the Lloyds app from Halifax. it is very unreliable, it rarely lets me log in first time and sometimes takes 3 or 4 attempts to work. there is always an error message or the app just opens and closes again. Not a good user experience and difficult when I need to send money quickly",
+   "thumbsUpCount": 1,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-22T11:08:37",
+   "userName": "Oliver Beddow"
+  },
+  {
+   "rating": 5,
+   "content": "Quick and easy to use",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-22T10:07:42",
+   "userName": "Tina Simmons"
+  },
+  {
+   "rating": 5,
+   "content": "very happy",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-22T07:54:43",
+   "userName": "Ahmed Esakjee"
+  },
+  {
+   "rating": 5,
+   "content": "I love the bank app. It keeps me informed and works great. I'd like to add I'm visually impaired blind and can operate it fine with voice assistance.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-22T01:08:01",
+   "userName": "Kristina Mcluskey"
+  },
+  {
+   "rating": 5,
+   "content": "FANTASTICO",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-21T18:49:55",
+   "userName": "DR. GERRY GREEN"
+  },
+  {
+   "rating": 1,
+   "content": "The app has never worked since the bank account transferred from Halifax. Keep getting technical issues message. No good to me when I'm on the move. Just opened an account with another bank.",
+   "thumbsUpCount": 1,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-21T18:44:42",
+   "userName": "Anthony Glasbey"
+  },
+  {
+   "rating": 5,
+   "content": "easy to use .",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-21T18:41:46",
+   "userName": "Muhammad Atique"
+  },
+  {
+   "rating": 4,
+   "content": "good easy to use app",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-21T18:15:40",
+   "userName": "Darren Impey"
+  },
+  {
+   "rating": 1,
+   "content": "worse app to use!! keeps crashing",
+   "thumbsUpCount": 1,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-21T17:41:46",
+   "userName": "Conar Guildford"
+  },
+  {
+   "rating": 1,
+   "content": "app logged me off repeatedly",
+   "thumbsUpCount": 1,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-21T15:12:30",
+   "userName": "sue pogson"
   }
  ],
- "record_count": 7346,
- "last_fetch_utc": "2026-12-22T14:37:40.626945+00:00"
+ "record_count": 7361,
+ "last_fetch_utc": "2026-12-23T14:20:43.970193+00:00"
 }

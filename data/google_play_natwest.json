@@ -17289,8 +17289,48 @@
    "reviewCreatedVersion": "07.63.0000.24686.0",
    "at": "2026-10-25T10:12:45",
    "userName": "Kiran CraZy cat mOm"
+  },
+  {
+   "rating": 5,
+   "content": "Great app \ud83d\udcaf",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-22T11:11:33",
+   "userName": "Anthony Vernon"
+  },
+  {
+   "rating": 5,
+   "content": "very good service \ud83d\udc4f",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-22T10:11:45",
+   "userName": "Lesley Wheeler"
+  },
+  {
+   "rating": 4,
+   "content": "yep",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-21T23:59:32",
+   "userName": "Goti Man"
+  },
+  {
+   "rating": 1,
+   "content": "I'm a mortgage customer. A million things in the only signup were begging me to get the app, so I jumped through all the hoops to get into it. The inspired way NatWest login works is you have a 10 digit customer number, a 20 character password, a 4 digit pin, and a 7 digit 'passcode' (also a number). Instead of just typing these in you have to put in, say, the 14th, 18th and 19th characters. After all that you can't actually do anything with mortgages in the app. It just takes you back to site.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-21T17:29:18",
+   "userName": "Rory"
+  },
+  {
+   "rating": 1,
+   "content": "In my experience, the NatWest app does very little to protect customers. When money was taken from my account without my permission, I contacted the Fraud Team and somehow ended up being blamed for a subscription I never authorised. I feel my money is not safe with NatWest. When customers report suspicious payments, they deserve real help and protection. So far, I\u2019ve received neither.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-21T15:49:28",
+   "userName": "M V"
   }
  ],
- "record_count": 2161,
- "last_fetch_utc": "2026-12-22T14:37:39.496308+00:00"
+ "record_count": 2166,
+ "last_fetch_utc": "2026-12-23T14:20:42.368228+00:00"
 }
