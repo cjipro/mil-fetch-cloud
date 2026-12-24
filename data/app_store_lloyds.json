@@ -24225,8 +24225,64 @@
    "version": "199.07",
    "date": "2026-12-20T03:38:48-07:00",
    "author": "Little Col"
+  },
+  {
+   "rating": 5,
+   "title": "Credit system",
+   "review": "Easy credit payment system",
+   "version": "199.07",
+   "date": "2026-12-22T15:23:52-07:00",
+   "author": "Me praying"
+  },
+  {
+   "rating": 5,
+   "title": "I love banking with you",
+   "review": "This is the best bank I\u2019ve had, very easy to use and so quick to help with any issues",
+   "version": "199.07",
+   "date": "2026-12-22T14:19:50-07:00",
+   "author": "Princess of Sweden"
+  },
+  {
+   "rating": 5,
+   "title": "Payment review",
+   "review": "Very good service",
+   "version": "199.07",
+   "date": "2026-12-22T07:26:07-07:00",
+   "author": "big chief shiny head"
+  },
+  {
+   "rating": 5,
+   "title": "My Go Too",
+   "review": "Makes my online banking experience a breeze, Thank you",
+   "version": "199.07",
+   "date": "2026-12-22T06:30:34-07:00",
+   "author": "GJR61"
+  },
+  {
+   "rating": 5,
+   "title": "Great banking",
+   "review": "Been with Lloyds Bank since 1966 and have always been impressed by their great customer service and care .",
+   "version": "199.07",
+   "date": "2026-12-22T06:14:10-07:00",
+   "author": "Sonnyboyslim"
+  },
+  {
+   "rating": 5,
+   "title": "Gifts",
+   "review": "Absolutely brilliant great way to send money to a family member",
+   "version": "199.07",
+   "date": "2026-12-22T05:17:46-07:00",
+   "author": "charlie savings"
+  },
+  {
+   "rating": 4,
+   "title": "Today/yesterday.",
+   "review": "The only thing I cannot stand is where a transaction is indicated as \u201cyesterday\u201d or \u201ctoday\u201d. It would be far more helpful to say the actual date - e.g. 16th or 17th. Please think about it.",
+   "version": "199.07",
+   "date": "2026-12-22T04:18:19-07:00",
+   "author": "Larry 67995"
   }
  ],
- "record_count": 3028,
- "last_fetch_utc": "2026-12-23T14:20:42.943044+00:00"
+ "record_count": 3035,
+ "last_fetch_utc": "2026-12-24T14:21:56.664585+00:00"
 }
