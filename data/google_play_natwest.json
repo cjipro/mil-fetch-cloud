@@ -17377,8 +17377,40 @@
    "reviewCreatedVersion": "07.73.0000.49626.0",
    "at": "2026-12-22T14:59:24",
    "userName": "Gloria"
+  },
+  {
+   "rating": 5,
+   "content": "its really good",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-24T09:39:35",
+   "userName": "Shko Hosein"
+  },
+  {
+   "rating": 5,
+   "content": "very Good app and bank",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-24T09:39:06",
+   "userName": "Aamirbutt"
+  },
+  {
+   "rating": 5,
+   "content": "best bank app",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.72.0000.46402.0",
+   "at": "2026-12-23T17:07:32",
+   "userName": "shuichi"
+  },
+  {
+   "rating": 5,
+   "content": "This App is Excellent.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-23T17:00:01",
+   "userName": "Ralph Anderson"
   }
  ],
- "record_count": 2172,
- "last_fetch_utc": "2026-12-24T14:21:55.340704+00:00"
+ "record_count": 2176,
+ "last_fetch_utc": "2026-12-25T14:17:41.129516+00:00"
 }

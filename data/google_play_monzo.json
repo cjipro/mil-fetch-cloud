@@ -15769,8 +15769,72 @@
    "reviewCreatedVersion": "8.14.0",
    "at": "2026-12-22T14:52:27",
    "userName": "Adam Paul"
+  },
+  {
+   "rating": 5,
+   "content": "Who had the bright idea to change the notification sound, its terrible, please change it back.",
+   "thumbsUpCount": 2,
+   "reviewCreatedVersion": "8.14.0",
+   "at": "2026-12-24T13:55:31",
+   "userName": "Jason Lee"
+  },
+  {
+   "rating": 1,
+   "content": "they just closed my account without any reason or notice plus my daughter and friends accounts, be careful \ud83e\uddd0",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "6.33.1",
+   "at": "2026-12-24T03:45:01",
+   "userName": "Edward Ramm"
+  },
+  {
+   "rating": 5,
+   "content": "Convenient and efficient online banking",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.14.0",
+   "at": "2026-12-23T20:29:17",
+   "userName": "FIONA CLUCAS"
+  },
+  {
+   "rating": 5,
+   "content": "so easy to use, resolve issues quickly. no complaints.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.14.0",
+   "at": "2026-12-23T19:29:52",
+   "userName": "Robert Reeve"
+  },
+  {
+   "rating": 5,
+   "content": "Great service on Monzo always very helpful x",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.14.0",
+   "at": "2026-12-23T19:02:26",
+   "userName": "Wendy Allen"
+  },
+  {
+   "rating": 5,
+   "content": "love this app",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.6.0",
+   "at": "2026-12-23T18:37:33",
+   "userName": "Daniel Osborne"
+  },
+  {
+   "rating": 5,
+   "content": "best bank out there",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.14.0",
+   "at": "2026-12-23T16:55:10",
+   "userName": "Thomas Kelly"
+  },
+  {
+   "rating": 5,
+   "content": "perfect",
+   "thumbsUpCount": 1,
+   "reviewCreatedVersion": "8.14.0",
+   "at": "2026-12-23T16:19:57",
+   "userName": "dhouibi yahya"
   }
  ],
- "record_count": 1971,
- "last_fetch_utc": "2026-12-24T14:22:01.215759+00:00"
+ "record_count": 1979,
+ "last_fetch_utc": "2026-12-25T14:17:46.941184+00:00"
 }

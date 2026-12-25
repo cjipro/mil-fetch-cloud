@@ -13737,8 +13737,56 @@
    "version": "7.73.1",
    "date": "2026-12-22T05:21:19-07:00",
    "author": "Willie dicky"
+  },
+  {
+   "rating": 1,
+   "title": "Painful to login with no password manager support",
+   "review": "Logs me out regularly. Requires you to know customer number, password and pin  to login, does not support password managers, if you try to switch apps to copy codes it resets back to the start, very painful. Solution was to write codes down on a piece of paper which feels like a security flaw.",
+   "version": "7.73.1",
+   "date": "2026-12-23T22:26:19-07:00",
+   "author": "PaulmW"
+  },
+  {
+   "rating": 4,
+   "title": "Mr",
+   "review": "Normal account statement difficult to access. Not enough information given on the account that is available",
+   "version": "7.73.1",
+   "date": "2026-12-23T13:48:09-07:00",
+   "author": "P5b71"
+  },
+  {
+   "rating": 5,
+   "title": "Vladiblab",
+   "review": "Love you guys",
+   "version": "7.73.1",
+   "date": "2026-12-23T10:28:26-07:00",
+   "author": "Estragob"
+  },
+  {
+   "rating": 5,
+   "title": "Very good Bank!",
+   "review": "The app is very good and easy to manage.",
+   "version": "7.73.1",
+   "date": "2026-12-23T07:45:18-07:00",
+   "author": "Faith Cross."
+  },
+  {
+   "rating": 3,
+   "title": "Invest.natwest.com & spending trackers",
+   "review": "Please can you build a clear section displaying precise details of pending withdrawals and investments- currently messages are really vague. More monthly account activity & spending breakdowns & available fund trajectory graphics would also be very useful. Otherwise app is okay",
+   "version": "7.73.1",
+   "date": "2026-12-23T04:56:32-07:00",
+   "author": "KemosabeChi"
+  },
+  {
+   "rating": 5,
+   "title": "Love NatWest",
+   "review": "Amazing",
+   "version": "7.73.1",
+   "date": "2026-12-23T01:04:09-07:00",
+   "author": "jj030121"
   }
  ],
- "record_count": 1717,
- "last_fetch_utc": "2026-12-24T14:21:54.718014+00:00"
+ "record_count": 1723,
+ "last_fetch_utc": "2026-12-25T14:17:39.797448+00:00"
 }
