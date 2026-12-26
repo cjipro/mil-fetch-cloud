@@ -32025,8 +32025,72 @@
    "reviewCreatedVersion": null,
    "at": "2026-12-23T17:30:23",
    "userName": "Robot Hutchison"
+  },
+  {
+   "rating": 1,
+   "content": "app is broken and cannot connect to service.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-25T13:26:48",
+   "userName": "Jamie Collins (Xcile92 & Paradise X)"
+  },
+  {
+   "rating": 5,
+   "content": "Excellent app!",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-25T12:44:19",
+   "userName": "Felicity Tredinnick"
+  },
+  {
+   "rating": 5,
+   "content": "fast and easy",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-25T12:12:04",
+   "userName": "Ian Spraggon"
+  },
+  {
+   "rating": 1,
+   "content": "You can not reorder your accounts anymore as you cannot scroll, so if you have more than 4 accounts, you'll never see the fith account, so frustrating.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-25T07:01:56",
+   "userName": "Glen Murrell-Young"
+  },
+  {
+   "rating": 1,
+   "content": "Telling me a can't transfer my money because it needs to update but there are no updates on the app store it was fine the other day. Terrible service.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-25T01:07:56",
+   "userName": "Samuel Fifield"
+  },
+  {
+   "rating": 5,
+   "content": "\ud83d\udc4d",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-24T20:32:00",
+   "userName": "Beatriz Hurtado Valencia"
+  },
+  {
+   "rating": 1,
+   "content": "After the new GUI update it is a nightmare to see and follow the credit card ... It is absolutely useless",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-24T19:08:17",
+   "userName": "joco kacso"
+  },
+  {
+   "rating": 5,
+   "content": "Great service.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-24T16:21:42",
+   "userName": "Paul Reilly"
   }
  ],
- "record_count": 4003,
- "last_fetch_utc": "2026-12-25T14:17:50.761891+00:00"
+ "record_count": 4011,
+ "last_fetch_utc": "2026-12-26T13:43:49.691790+00:00"
 }

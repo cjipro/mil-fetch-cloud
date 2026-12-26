@@ -17225,8 +17225,64 @@
    "reviewCreatedVersion": "3.77.3",
    "at": "2026-12-23T16:02:25",
    "userName": "mo jas"
+  },
+  {
+   "rating": 5,
+   "content": "Very easy to navigate",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-25T08:00:25",
+   "userName": "Billy Trimble"
+  },
+  {
+   "rating": 1,
+   "content": "Had a mortgage with HSBC for a year, app still won't let me log in. This is not an unsolved problem, devs, get it together.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-25T07:39:47",
+   "userName": "Y T"
+  },
+  {
+   "rating": 5,
+   "content": "wonderful app for aiding the control of my finances.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-25T06:01:52",
+   "userName": "Derek Angel"
+  },
+  {
+   "rating": 5,
+   "content": "Been with them for more than 40 years and never had a problem.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-25T00:18:55",
+   "userName": "Nigel Hocq"
+  },
+  {
+   "rating": 1,
+   "content": "immobile banking and is a waste of time and no use needed but is nothing but a shambles and rubbish and useless. try keeping it simple, but that is unlikely. if it ain't broke don't fix it.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-24T20:45:11",
+   "userName": "A Google user"
+  },
+  {
+   "rating": 5,
+   "content": "On the HSBC app I get my banking done without fuss and it feels secure.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-24T17:03:55",
+   "userName": "David Bartle"
+  },
+  {
+   "rating": 5,
+   "content": "\ud83d\ude06\ud83e\udd70\ud83e\udd70\ud83e\udd29\ud83d\ude0d\ud83e\udd70\ud83d\ude18\ud83d\ude18\ud83e\udd29\ud83d\ude0d\ud83e\udd29\ud83d\ude18\ud83e\udd29\ud83d\ude18\ud83d\ude1b\ud83e\udee0\ud83d\ude06\ud83d\ude09",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-24T15:02:36",
+   "userName": "Travis Dalte"
   }
  ],
- "record_count": 2153,
- "last_fetch_utc": "2026-12-25T14:17:45.407770+00:00"
+ "record_count": 2160,
+ "last_fetch_utc": "2026-12-26T13:43:45.268424+00:00"
 }
