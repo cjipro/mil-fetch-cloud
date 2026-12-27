@@ -17281,8 +17281,64 @@
    "reviewCreatedVersion": null,
    "at": "2026-12-24T15:02:36",
    "userName": "Travis Dalte"
+  },
+  {
+   "rating": 5,
+   "content": "Excellent Services",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-26T12:48:37",
+   "userName": "Royal India"
+  },
+  {
+   "rating": 5,
+   "content": "Easy",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-26T12:29:01",
+   "userName": "Oooo"
+  },
+  {
+   "rating": 5,
+   "content": "Never a problem. Everything just works.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.3",
+   "at": "2026-12-26T11:29:29",
+   "userName": "Paul Price"
+  },
+  {
+   "rating": 2,
+   "content": "Clunky, and not intuitive",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.3",
+   "at": "2026-12-26T00:52:17",
+   "userName": "Rob Wix"
+  },
+  {
+   "rating": 1,
+   "content": "Dark Mode is not usable, the text is Black on Black in many places. I wasted an entire hour trying to report this using the in-app \"chat\" due to their chatbot not understanding the concept of a software bug report.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-26T00:04:48",
+   "userName": "Rich ard"
+  },
+  {
+   "rating": 5,
+   "content": "very banksy",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-25T17:43:47",
+   "userName": "Woffy Wup"
+  },
+  {
+   "rating": 1,
+   "content": "25/12/26: Another update from HSBC and another cock-up. Once again I can't deposit cheques using the app and have just wasted half an hour trying to do so. All because HSBC can't develop an app that actually works. It really is pathetic.",
+   "thumbsUpCount": 6,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-25T14:38:20",
+   "userName": "Mark Ireland"
   }
  ],
- "record_count": 2160,
- "last_fetch_utc": "2026-12-26T13:43:45.268424+00:00"
+ "record_count": 2167,
+ "last_fetch_utc": "2026-12-27T13:58:36.670353+00:00"
 }

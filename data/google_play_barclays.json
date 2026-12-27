@@ -32089,8 +32089,48 @@
    "reviewCreatedVersion": "8.31.1",
    "at": "2026-12-24T16:21:42",
    "userName": "Paul Reilly"
+  },
+  {
+   "rating": 3,
+   "content": "Using the app for over a year, generally fine. But paying my Barclaycard in full with my Revolut card is impossible: authorisation is needed in the Revolut app, and the moment I switch to Revolut, Barclays closes the payment page completely. Support suggested mobile data instead of Wi-Fi and split screen \u2014 neither works, and split screen isn't even an option for this app. The only workaround is a second phone. If this is a security measure, it's a fault by design for single-phone users.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-26T13:50:09",
+   "userName": "Nikolaos Lamprou"
+  },
+  {
+   "rating": 5,
+   "content": "The Barclays bank at Dockside in Chatham is great Dartford not so good.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-26T12:25:41",
+   "userName": "Yelena Knight"
+  },
+  {
+   "rating": 5,
+   "content": "ok",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-26T11:18:00",
+   "userName": "Tomasz Tredota"
+  },
+  {
+   "rating": 5,
+   "content": "High Securi",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-26T11:13:22",
+   "userName": "Snoopy Chong"
+  },
+  {
+   "rating": 5,
+   "content": "perfect service",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-25T22:02:15",
+   "userName": "Adrian Gaitan"
   }
  ],
- "record_count": 4011,
- "last_fetch_utc": "2026-12-26T13:43:49.691790+00:00"
+ "record_count": 4016,
+ "last_fetch_utc": "2026-12-27T13:58:41.719137+00:00"
 }
