@@ -21137,8 +21137,88 @@
    "version": "3.78.8",
    "date": "2026-12-24T21:47:01-07:00",
    "author": "shanne12"
+  },
+  {
+   "rating": 4,
+   "title": "Balance",
+   "review": "Generally an excellent app, please bring back the running balance after transactions, deposits, etc.",
+   "version": "3.78.8",
+   "date": "2026-12-27T02:12:38-07:00",
+   "author": "thisnicknameistaken\u00a1"
+  },
+  {
+   "rating": 1,
+   "title": "Terrible",
+   "review": "Who are these people giving this app 5 stars, very questionable! The new app is a disaster, even the basics are amiss such as the remaining account balance in transactions is now replaced with total transaction value for the day , useful but pointless , bring back the previous interface or at least give us the choice!",
+   "version": "3.78.8",
+   "date": "2026-12-27T02:08:15-07:00",
+   "author": "Mcgregora"
+  },
+  {
+   "rating": 1,
+   "title": "Like the new layout",
+   "review": "The old one was much easier to use",
+   "version": "3.78.8",
+   "date": "2026-12-26T08:59:54-07:00",
+   "author": "Supered195"
+  },
+  {
+   "rating": 2,
+   "title": "Locked out",
+   "review": "When it updates, I get locked out unless you have photo ID to hand. Happened when away from home and I am stuck.",
+   "version": "3.78.8",
+   "date": "2026-12-26T08:47:54-07:00",
+   "author": "KSS2488"
+  },
+  {
+   "rating": 1,
+   "title": "App is so bad to not show running account balance",
+   "review": "I\u2019m flabbergasted that they have now changed the look of the account info. When you go into accounts they show what\u2019s gone in and out and every day summarise the total in/out BUT you CANNOT see an account balance of each day! \nYou can only see what your account balance is of today. \nIt\u2019s totally ridiculous and unreasonable for a modern banking app to not show this. \nBanked with Barclays nearly 30 years I\u2019m outraged at this.",
+   "version": "3.78.8",
+   "date": "2026-12-26T07:37:12-07:00",
+   "author": "Howtis"
+  },
+  {
+   "rating": 1,
+   "title": "Dislike",
+   "review": "I dislike the latest version of the app mainly how transactions appear with no running total. Why is there any need to change what was perfectly good in the first place? Just annoying!!",
+   "version": "3.78.8",
+   "date": "2026-12-26T07:00:06-07:00",
+   "author": "Anon2030mous"
+  },
+  {
+   "rating": 5,
+   "title": "Thanks for all the help!",
+   "review": "\ud83e\udee1",
+   "version": "3.78.8",
+   "date": "2026-12-26T06:28:23-07:00",
+   "author": "Vegan Can Dan"
+  },
+  {
+   "rating": 1,
+   "title": "Awful banking app",
+   "review": "I\u2019ve used lots of banking apps and this is definitely the worst one. Even trying to do something simple like pay a credit card bill is impossible. It won\u2019t let you pay via another bank. It won\u2019t let you pay via card. It won\u2019t let you set up a direct debit. The only alternative is to go into a branch. Making the app a complete waste of time.",
+   "version": "3.78.8",
+   "date": "2026-12-26T04:47:53-07:00",
+   "author": "\"| Rory |\""
+  },
+  {
+   "rating": 3,
+   "title": "Was better before",
+   "review": "The latest version is showing daily spend on each day in the account. If would be better if there was a switch to show account balance at the end of every day like it did in previous versions",
+   "version": "3.78.8",
+   "date": "2026-12-26T02:19:02-07:00",
+   "author": "djpvjc"
+  },
+  {
+   "rating": 5,
+   "title": "Easy to use",
+   "review": "Easy to use and transfer. Easy to pay cheques in and see balances",
+   "version": "3.78.8",
+   "date": "2026-12-26T02:09:22-07:00",
+   "author": "Chin Pom b"
   }
  ],
- "record_count": 2642,
- "last_fetch_utc": "2026-12-27T13:58:40.982663+00:00"
+ "record_count": 2652,
+ "last_fetch_utc": "2026-12-28T17:15:36.837353+00:00"
 }

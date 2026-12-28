@@ -17409,8 +17409,40 @@
    "reviewCreatedVersion": null,
    "at": "2026-12-23T17:00:01",
    "userName": "Ralph Anderson"
+  },
+  {
+   "rating": 5,
+   "content": "really good easy to use",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-27T13:04:12",
+   "userName": "David"
+  },
+  {
+   "rating": 5,
+   "content": "good and easy",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-27T12:04:24",
+   "userName": "Allan Paul"
+  },
+  {
+   "rating": 5,
+   "content": "Always been an excellent experience using Natwest's banking app.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-27T10:29:13",
+   "userName": "T S"
+  },
+  {
+   "rating": 3,
+   "content": "Not as intuitive as other banking apps",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-27T10:17:53",
+   "userName": "Llywelyn Owen"
   }
  ],
- "record_count": 2176,
- "last_fetch_utc": "2026-12-25T14:17:41.129516+00:00"
+ "record_count": 2180,
+ "last_fetch_utc": "2026-12-28T17:15:11.847560+00:00"
 }

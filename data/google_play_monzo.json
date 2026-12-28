@@ -15881,8 +15881,32 @@
    "reviewCreatedVersion": "8.14.0",
    "at": "2026-12-25T19:02:24",
    "userName": "Chloe Green"
+  },
+  {
+   "rating": 2,
+   "content": "ok. but their double payments aspect seems to be a scam.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.15.0",
+   "at": "2026-12-27T16:10:22",
+   "userName": "Stevie Robertson"
+  },
+  {
+   "rating": 5,
+   "content": "I love Monzo so much and It's so easy and makes my life easy for me and my 2 daughters aged 15 and 10. for me it's the best",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.14.0",
+   "at": "2026-12-27T15:46:07",
+   "userName": "Soumeya 14"
+  },
+  {
+   "rating": 1,
+   "content": "Installed this app to help my son control his spending. What aload of rubbish. Can't really do that much on it. Even something as canceling subscriptions services",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.15.0",
+   "at": "2026-12-27T07:56:35",
+   "userName": "Taylor Nicol-Hinde"
   }
  ],
- "record_count": 1985,
- "last_fetch_utc": "2026-12-27T13:58:38.068381+00:00"
+ "record_count": 1988,
+ "last_fetch_utc": "2026-12-28T17:15:19.055567+00:00"
 }
