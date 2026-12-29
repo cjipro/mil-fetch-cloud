@@ -59577,8 +59577,48 @@
    "reviewCreatedVersion": "199.07",
    "at": "2026-12-26T14:24:26",
    "userName": "Nigel Ward"
+  },
+  {
+   "rating": 1,
+   "content": "Terrible customer service!! After resetting my phone, I tried to log in to the app. I had to call the bank to get a passcode. I got the passcode. Told me to hang up and follow on screen instructions. I did. Next instruction was to call the bank to get a passcode. I called the bank. I got the passcode. Told me to hang up and follow on screen instructions. I did. Next instruction......and so on for half a dozen times!! Am now unable to access MY bank account and MY money!!! Utter disgrace!!",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-28T14:09:52",
+   "userName": "Andrew Penny"
+  },
+  {
+   "rating": 3,
+   "content": "decent",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-28T12:59:35",
+   "userName": "Tom C"
+  },
+  {
+   "rating": 5,
+   "content": "Very easy to operate and Very reliable",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-28T00:40:43",
+   "userName": "OLAWOORE TAIWO"
+  },
+  {
+   "rating": 1,
+   "content": "I've got to almost the very end of creating online banking and the last step it just throws an error. saying I'm not connected to the Internet even though everything else worked and when I try other apps Internet is working. strange that still apps are made that have basic bugs and issues.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-27T20:19:18",
+   "userName": "Jurgen Kermik"
+  },
+  {
+   "rating": 5,
+   "content": "All good",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-27T18:08:48",
+   "userName": "Not me"
   }
  ],
- "record_count": 7447,
- "last_fetch_utc": "2026-12-28T17:15:13.732809+00:00"
+ "record_count": 7452,
+ "last_fetch_utc": "2026-12-29T15:27:25.135066+00:00"
 }

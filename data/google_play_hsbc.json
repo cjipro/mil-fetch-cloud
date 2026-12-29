@@ -17369,8 +17369,32 @@
    "reviewCreatedVersion": "3.77.0",
    "at": "2026-12-26T18:19:40",
    "userName": "Amrit Singh"
+  },
+  {
+   "rating": 4,
+   "content": "fails biometrics recognition too frequently. has needed several reinstall routines.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-28T12:13:57",
+   "userName": "Keri Lewis"
+  },
+  {
+   "rating": 3,
+   "content": "unclear how to set up standing orders",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-28T09:36:43",
+   "userName": "Ashlynn Hudson-Welburn"
+  },
+  {
+   "rating": 5,
+   "content": "No issues or problems, easy to use and navigate around and all in all a good service with easy access to your money.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-27T20:12:11",
+   "userName": "Mark Witheridge"
   }
  ],
- "record_count": 2171,
- "last_fetch_utc": "2026-12-28T17:15:15.384321+00:00"
+ "record_count": 2174,
+ "last_fetch_utc": "2026-12-29T15:27:26.365382+00:00"
 }

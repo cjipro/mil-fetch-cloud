@@ -17441,8 +17441,32 @@
    "reviewCreatedVersion": "07.73.0000.49626.0",
    "at": "2026-12-27T10:17:53",
    "userName": "Llywelyn Owen"
+  },
+  {
+   "rating": 2,
+   "content": "lack of ease. chuck a search option that is decent",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-28T03:34:09",
+   "userName": "Homebrew Records"
+  },
+  {
+   "rating": 5,
+   "content": "yes absolutely fine and I like how quick they are to update me on the app about my balance. No issues with them.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-27T20:27:12",
+   "userName": "Louise Lyle"
+  },
+  {
+   "rating": 1,
+   "content": "Can't paste my info from a password manager, and if you swap to another app (LIKE A PASSWORD MANAGER) it resets back to step 1 of login. Shockingly unusable. How does this app have 4.7 stars?",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-27T18:27:27",
+   "userName": "Joe Todd"
   }
  ],
- "record_count": 2180,
- "last_fetch_utc": "2026-12-28T17:15:11.847560+00:00"
+ "record_count": 2183,
+ "last_fetch_utc": "2026-12-29T15:27:23.126178+00:00"
 }

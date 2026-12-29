@@ -15905,8 +15905,40 @@
    "reviewCreatedVersion": "8.15.0",
    "at": "2026-12-27T07:56:35",
    "userName": "Taylor Nicol-Hinde"
+  },
+  {
+   "rating": 5,
+   "content": "This is the best banking app I have ever used.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-28T15:20:14",
+   "userName": "Rita Bessa"
+  },
+  {
+   "rating": 5,
+   "content": "bin with monzo for 6 years now best bank ive ever bin with",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.15.0",
+   "at": "2026-12-28T11:47:15",
+   "userName": "Paul Maddox"
+  },
+  {
+   "rating": 5,
+   "content": "fire",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.15.0",
+   "at": "2026-12-28T00:50:09",
+   "userName": "Maria Thomas"
+  },
+  {
+   "rating": 5,
+   "content": "Better than All banks with Branches. They say you need to be on the paid plan to get virtual cards but you can get them on the free plan. Good App Layout Faster payments go straight though depending on the other bank. Good custormer Service",
+   "thumbsUpCount": 2,
+   "reviewCreatedVersion": "8.10.0",
+   "at": "2026-11-27T10:00:57",
+   "userName": "A Google user"
   }
  ],
- "record_count": 1988,
- "last_fetch_utc": "2026-12-28T17:15:19.055567+00:00"
+ "record_count": 1992,
+ "last_fetch_utc": "2026-12-29T15:27:28.350924+00:00"
 }

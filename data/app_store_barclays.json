@@ -21217,8 +21217,40 @@
    "version": "3.78.8",
    "date": "2026-12-26T02:09:22-07:00",
    "author": "Chin Pom b"
+  },
+  {
+   "rating": 5,
+   "title": "Excellent",
+   "review": "Always easy to use and so handy to check balances etc",
+   "version": "3.78.8",
+   "date": "2026-12-27T23:38:19-07:00",
+   "author": "J?xxx"
+  },
+  {
+   "rating": 1,
+   "title": "Annoying \u201cupdate\u201d",
+   "review": "Why have you got rid of the end of day balance in the transaction view? \nMakes it very hard to reconcile transactions.",
+   "version": "3.78.8",
+   "date": "2026-12-27T15:15:34-07:00",
+   "author": "M@tyyK"
+  },
+  {
+   "rating": 1,
+   "title": "Unusable App",
+   "review": "This app has to be the worst banking app I\u2019ve ever used. Slow loading, lagging constantly. Approving payments is a chore. Luckily I don\u2019t use this as my main banking app.",
+   "version": "3.78.8",
+   "date": "2026-12-27T10:21:11-07:00",
+   "author": "I'mA)G468"
+  },
+  {
+   "rating": 1,
+   "title": "Mr",
+   "review": "Reb",
+   "version": "3.78.8",
+   "date": "2026-12-27T10:20:52-07:00",
+   "author": "Rebwar 77"
   }
  ],
- "record_count": 2652,
- "last_fetch_utc": "2026-12-28T17:15:36.837353+00:00"
+ "record_count": 2656,
+ "last_fetch_utc": "2026-12-29T15:27:31.771378+00:00"
 }

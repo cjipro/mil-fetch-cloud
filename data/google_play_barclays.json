@@ -32193,8 +32193,72 @@
    "reviewCreatedVersion": "8.31.1",
    "at": "2026-12-24T11:48:37",
    "userName": "Sky Lahh"
+  },
+  {
+   "rating": 1,
+   "content": "Not as well optimised as the Apple one. Shame.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-28T13:44:54",
+   "userName": "Daniele Sorrenti"
+  },
+  {
+   "rating": 5,
+   "content": "much improved online banking, easy to navigate.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-28T12:53:48",
+   "userName": "Diana Wilms"
+  },
+  {
+   "rating": 5,
+   "content": "very good thanks \ud83d\ude0a",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-28T12:35:14",
+   "userName": "Abdulkader Arbash"
+  },
+  {
+   "rating": 5,
+   "content": "good bank recommend highly",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-28T11:51:35",
+   "userName": "Vinny Parks"
+  },
+  {
+   "rating": 4,
+   "content": "Implement dark mode. Thats a standard requirement nowadays. App is good but hurts the eyes in without having to dim screen manually. Match your website optional themes, man!!!",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-28T10:43:13",
+   "userName": "Patrick Addo"
+  },
+  {
+   "rating": 1,
+   "content": "why can't I see my daily closing balance any more? Unbelievable. After 30 years with this same account I'll look into switching now",
+   "thumbsUpCount": 2,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-28T08:18:47",
+   "userName": "Carly Bianca Mead"
+  },
+  {
+   "rating": 1,
+   "content": "trash, does not work, logs me out literally every time, the sign in process is beyond painful and requires calling a call center - just use the website",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-28T00:11:49",
+   "userName": "Andrew Kidd"
+  },
+  {
+   "rating": 2,
+   "content": "it does crash sometimes which causes problems for me",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-27T20:56:55",
+   "userName": "Naomi Walmsley"
   }
  ],
- "record_count": 4024,
- "last_fetch_utc": "2026-12-28T17:15:37.598779+00:00"
+ "record_count": 4032,
+ "last_fetch_utc": "2026-12-29T15:27:32.637406+00:00"
 }
