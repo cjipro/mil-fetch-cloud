@@ -17393,8 +17393,88 @@
    "reviewCreatedVersion": "3.77.0",
    "at": "2026-12-27T20:12:11",
    "userName": "Mark Witheridge"
+  },
+  {
+   "rating": 5,
+   "content": "efficient service",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-29T12:28:44",
+   "userName": "Anna Syngellakis"
+  },
+  {
+   "rating": 2,
+   "content": "App is ok until you want to scan in a cheque, absolutely hopeless. Tried online help, no use. Phoned HSBC, operator walked through and was surprised when it did not work. A complaint was raised and rejected. I challenged the rejection and informed to take it to my local branch. What local branch, nearest branch over 10 miles away. The issue has been around for months. Fix it HSBC.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-29T10:49:14",
+   "userName": "G"
+  },
+  {
+   "rating": 5,
+   "content": "very helpful when dealing with a query.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-29T09:56:00",
+   "userName": "Lionel Murphy"
+  },
+  {
+   "rating": 5,
+   "content": "excellent service",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-29T08:58:47",
+   "userName": "Paul Attwood"
+  },
+  {
+   "rating": 1,
+   "content": "I still can't use private keyboards, yet gboard is fine? Make it make sense, I wouldn't trust Google as far as I could throw them. It's nearly 2027 and blanket bans like this are ridiculous. Google is known to take all our data, yet HSBC trust them but not keyboards that don't even have internet access? Embarrassing for an international bank like this.",
+   "thumbsUpCount": 2,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-29T06:11:57",
+   "userName": "B. Bluebriz"
+  },
+  {
+   "rating": 5,
+   "content": "Global Account is great for foreign transactions",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-28T23:53:53",
+   "userName": "Bev"
+  },
+  {
+   "rating": 5,
+   "content": "good good",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-28T23:35:25",
+   "userName": "noureddine chouania"
+  },
+  {
+   "rating": 2,
+   "content": "Very slow to load, but a good app none the less.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.3",
+   "at": "2026-12-28T22:30:29",
+   "userName": "Will Shaw-Kew"
+  },
+  {
+   "rating": 5,
+   "content": "easy to use",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-28T20:00:40",
+   "userName": "Patricia Jones"
+  },
+  {
+   "rating": 5,
+   "content": "good",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-28T15:39:39",
+   "userName": "carol mendonca"
   }
  ],
- "record_count": 2174,
- "last_fetch_utc": "2026-12-29T15:27:26.365382+00:00"
+ "record_count": 2184,
+ "last_fetch_utc": "2026-12-30T14:42:37.021490+00:00"
 }

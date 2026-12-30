@@ -59617,8 +59617,112 @@
    "reviewCreatedVersion": null,
    "at": "2026-12-27T18:08:48",
    "userName": "Not me"
+  },
+  {
+   "rating": 1,
+   "content": "Why can I only scroll back 6 months ? For earlier entries you have to use the search tool which is very glitchy, finding an entry 1 minute and then finding nothing the next. Compared to the old Halifax app this is absolutely rubbish.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-29T14:06:35",
+   "userName": "Ronnie M"
+  },
+  {
+   "rating": 4,
+   "content": "works fine. a little painful to navigate.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-29T13:18:24",
+   "userName": "Echoed at WellOfSilence"
+  },
+  {
+   "rating": 5,
+   "content": "absolutely epic app. As good as the Halifax App. 5/5 stars",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-29T12:56:25",
+   "userName": "Cormac McCarthy"
+  },
+  {
+   "rating": 1,
+   "content": "payments in and out don't send notifications when a direct debit has been paid. android notifications are enabled too..",
+   "thumbsUpCount": 3,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-29T10:21:01",
+   "userName": "Mark -"
+  },
+  {
+   "rating": 5,
+   "content": "all good.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-29T09:37:43",
+   "userName": "robert adcock"
+  },
+  {
+   "rating": 5,
+   "content": "Excellent. Does everything I want it to very well.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-29T07:10:35",
+   "userName": "Alistair MacInnes"
+  },
+  {
+   "rating": 5,
+   "content": "best banking",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-28T21:05:13",
+   "userName": "Jack Llewellyn"
+  },
+  {
+   "rating": 5,
+   "content": "Great no problems",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-28T20:18:45",
+   "userName": "mick gore"
+  },
+  {
+   "rating": 5,
+   "content": "Super quick, secure, and easy to use. Never had any issues.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-28T19:33:42",
+   "userName": "Nichola Pelser"
+  },
+  {
+   "rating": 4,
+   "content": "Quick and helpful",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-28T18:34:47",
+   "userName": "Moshud"
+  },
+  {
+   "rating": 5,
+   "content": "quick and easy , professional \ud83d\udc4c",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-28T18:09:07",
+   "userName": "Travis Skelton"
+  },
+  {
+   "rating": 1,
+   "content": "tried to verify a payment, I received the notification from the app but there's nothing inside the Lloyds app to verify. utterly incompetent. Who's managing your IT? And can you not try and paint crypto in a bad light? Out of the 1000's of possible scams, Don't be anti crypto. Can't search over a period of time I have to month by month back in time from the present searching for transactions years ago, unprofessional from Lloyds. Can't take a screen shot or copy payee information. Apps unusable",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-28T17:30:15",
+   "userName": "Ian"
+  },
+  {
+   "rating": 5,
+   "content": "good",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "199.07",
+   "at": "2026-12-28T17:04:33",
+   "userName": "Toni \u201cHARLEY\u201d Broom"
   }
  ],
- "record_count": 7452,
- "last_fetch_utc": "2026-12-29T15:27:25.135066+00:00"
+ "record_count": 7465,
+ "last_fetch_utc": "2026-12-30T14:42:29.128128+00:00"
 }

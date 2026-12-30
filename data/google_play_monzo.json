@@ -15937,8 +15937,24 @@
    "reviewCreatedVersion": "8.10.0",
    "at": "2026-11-27T10:00:57",
    "userName": "A Google user"
+  },
+  {
+   "rating": 1,
+   "content": "stopped working on samsungs21 have to update phone no longer suports it",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "6.35.0",
+   "at": "2026-12-29T01:03:10",
+   "userName": "cheyrl kennedy"
+  },
+  {
+   "rating": 2,
+   "content": "High cash withdrawal fees and deceptive limit notifications that make you think you can increase your fee limit but all it does is let you get charged more fees by letting you take out more without increasing the \u00a3400/month free cash withdrawal limit.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.14.0",
+   "at": "2026-12-28T16:22:17",
+   "userName": "Daniel Noakes"
   }
  ],
- "record_count": 1992,
- "last_fetch_utc": "2026-12-29T15:27:28.350924+00:00"
+ "record_count": 1994,
+ "last_fetch_utc": "2026-12-30T14:42:42.404361+00:00"
 }

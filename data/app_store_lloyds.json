@@ -24873,8 +24873,120 @@
    "version": "199.07",
    "date": "2026-12-27T06:04:54-07:00",
    "author": "Silvee Fox"
+  },
+  {
+   "rating": 5,
+   "title": "Very convenient and very easy",
+   "review": "Very convenient and easy",
+   "version": "199.07",
+   "date": "2026-12-28T16:24:09-07:00",
+   "author": "Bhabhaaaaa"
+  },
+  {
+   "rating": 5,
+   "title": "Beth",
+   "review": "Great bank easy app text you before they allow you to make big payments look after your money great customer service and gave me a loan when I needed it thank you",
+   "version": "199.07",
+   "date": "2026-12-28T12:36:32-07:00",
+   "author": "bessiebucket"
+  },
+  {
+   "rating": 5,
+   "title": "Banking",
+   "review": "All ways been helpful and easy to manage accounts",
+   "version": "199.07",
+   "date": "2026-12-28T10:10:35-07:00",
+   "author": "Big Dog Si"
+  },
+  {
+   "rating": 2,
+   "title": "Poor service",
+   "review": "Try to pay an amount from another bank and you would allow me? Disgrace",
+   "version": "199.07",
+   "date": "2026-12-28T09:39:46-07:00",
+   "author": "AK2015*"
+  },
+  {
+   "rating": 1,
+   "title": "Adverts on a banking App???",
+   "review": "The App itself it brilliant, easy to use & navigate around. \nWhat is starting to really annoy me are the constant prompts to rate the App, averts trying to take you outside the App etc. Admittedly, they're selling their own products but when I'm checking my accounts, I'm not interested in buying a property, setting up a mortgage etc.",
+   "version": "199.07",
+   "date": "2026-12-28T07:37:00-07:00",
+   "author": "Tyler BIII"
+  },
+  {
+   "rating": 5,
+   "title": "Best bank",
+   "review": "Best bank",
+   "version": "199.07",
+   "date": "2026-12-28T07:35:47-07:00",
+   "author": "Yoradan"
+  },
+  {
+   "rating": 1,
+   "title": "Poor Customer service",
+   "review": "Customer service is poor since you have taken over Halifax",
+   "version": "199.07",
+   "date": "2026-12-28T06:53:04-07:00",
+   "author": "Hmmm\u2026 not great"
+  },
+  {
+   "rating": 1,
+   "title": "Stress you call me",
+   "review": "You require paperwork only and someone decides to stop that happening. You go behind the payment yet is your fault and you\u2019ve got to pay for it.",
+   "version": "199.07",
+   "date": "2026-12-28T06:42:15-07:00",
+   "author": "Betty_oakley"
+  },
+  {
+   "rating": 1,
+   "title": "Would give 0 stars if possible",
+   "review": "Amazed to see how many positive reviews there are for this app. It\u2019s unbelievably slow and clunky including being incredibly slow to load the opening screen. Then if you have a problem the chat function is pointless. They cannot help you and you just get passed from one agent to the next with nobody resolving anything. I\u2019ve unfortunately been migrated over from Halifax and my experiences are seriously making me consider closing my account and taking my money elsewhere.",
+   "version": "199.07",
+   "date": "2026-12-28T04:38:48-07:00",
+   "author": "Manchuey"
+  },
+  {
+   "rating": 5,
+   "title": "Good",
+   "review": "Good",
+   "version": "199.07",
+   "date": "2026-12-28T04:04:25-07:00",
+   "author": "kwasbob"
+  },
+  {
+   "rating": 1,
+   "title": "Disliked. Fancy UI but not working occasionally",
+   "review": "I don\u2019t quite care the app\u2019s UI. Please could you make the app and infrastructure more reliable? Sometimes it doesn\u2019t even respond to clicks. And quite frequently the app would stuck at the loading pages",
+   "version": "199.07",
+   "date": "2026-12-28T02:21:17-07:00",
+   "author": "Samukc2000"
+  },
+  {
+   "rating": 2,
+   "title": "I don\u2019t like",
+   "review": "Ever since I stopped using the Halifax app, the Lloyds one has given me a lot of trouble: it\u2019s slow to load, the interface is dull, and it doesn\u2019t show payment transactions that do appear in my phone\u2019s notifications. I can\u2019t make online purchases.",
+   "version": "199.07",
+   "date": "2026-12-28T02:11:24-07:00",
+   "author": "KanjinetII"
+  },
+  {
+   "rating": 5,
+   "title": "Bank",
+   "review": "Best one ever used",
+   "version": "199.07",
+   "date": "2026-12-28T00:44:14-07:00",
+   "author": "Shushto"
+  },
+  {
+   "rating": 1,
+   "title": "So basic",
+   "review": "You\u2019re supposed to use the app to approve payments. But if you first have the app already open as you on would to for instance check your balance. Then the notification doesn\u2019t work. You have to shut the app down a few times. Then retry then it appears. It seems their developer is not aware if app lifecycle. Only tested it from Xcode rather than a cold run.",
+   "version": "199.07",
+   "date": "2026-12-28T00:42:02-07:00",
+   "author": "Helloniklas"
   }
  ],
- "record_count": 3109,
- "last_fetch_utc": "2026-12-29T15:27:24.303394+00:00"
+ "record_count": 3123,
+ "last_fetch_utc": "2026-12-30T14:42:28.118209+00:00"
 }

@@ -13881,8 +13881,24 @@
    "version": "7.73.1",
    "date": "2026-12-26T04:36:04-07:00",
    "author": "Boots and tiny tot"
+  },
+  {
+   "rating": 3,
+   "title": "Not great!",
+   "review": "I use a number of banking apps and find the NatWest to be on par with most. It\u2019s great that NatWest continue to update and add new features and functionality. The only issue I have is with the notifications. When they appear on the phones Home Screen and I select the notification which opens the app, it doesn\u2019t take me to the actual notification and I can\u2019t find it within the app. Where can I find the notification in the app??",
+   "version": "7.73.1",
+   "date": "2026-12-28T01:30:56-07:00",
+   "author": "A frustrated user\u2026"
+  },
+  {
+   "rating": 1,
+   "title": "R U B I S H",
+   "review": "After update you have to locate all your customer information and type it back in (without the app) what a poor piece of software.",
+   "version": "7.73.1",
+   "date": "2026-12-28T01:23:44-07:00",
+   "author": "J.#%"
   }
  ],
- "record_count": 1735,
- "last_fetch_utc": "2026-12-28T17:15:11.009156+00:00"
+ "record_count": 1737,
+ "last_fetch_utc": "2026-12-30T14:42:26.399368+00:00"
 }
