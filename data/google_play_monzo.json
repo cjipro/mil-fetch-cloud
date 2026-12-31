@@ -15953,8 +15953,64 @@
    "reviewCreatedVersion": "8.14.0",
    "at": "2026-12-28T16:22:17",
    "userName": "Daniel Noakes"
+  },
+  {
+   "rating": 4,
+   "content": "Monzo bank is good , it easy to opperate",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.15.0",
+   "at": "2026-12-30T12:00:29",
+   "userName": "Shakirat Shekoni"
+  },
+  {
+   "rating": 1,
+   "content": "Update not installing how do I access my account?",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.8.0",
+   "at": "2026-12-30T11:08:51",
+   "userName": "A Google user"
+  },
+  {
+   "rating": 5,
+   "content": "lovely thank you \ud83d\ude0a",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.15.0",
+   "at": "2026-12-30T00:37:50",
+   "userName": "Darren Marsh"
+  },
+  {
+   "rating": 4,
+   "content": "The most secure bank against breaches of Monzo's cloud and servers, because customer support cannot handle many of the requests I make. This includes strong PIN security against both social engineering and hackers, provided the PIN has never been used inside the Monzo app. Customer support cannot manage funds if asked to do so on my behalf. There is no web banking management or settings, because everything happens strictly in the Monzo app. No telephone banking services for money management.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "7.6.0",
+   "at": "2026-12-29T21:58:41",
+   "userName": "Tomas Antanas Venckevi\u010dius"
+  },
+  {
+   "rating": 2,
+   "content": "Can't update to new app",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-29T19:57:34",
+   "userName": "Neil Neil"
+  },
+  {
+   "rating": 2,
+   "content": "I experienced difficulties between banking apos",
+   "thumbsUpCount": 1,
+   "reviewCreatedVersion": "8.15.0",
+   "at": "2026-12-29T15:26:23",
+   "userName": "S Fell"
+  },
+  {
+   "rating": 1,
+   "content": "do not trust this bank, if u have savings in crypto this bank will flag you for fraud size your funds send the police to your home and ban you from banking with them.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2026-12-29T15:02:26",
+   "userName": "Peter J.S.Wright"
   }
  ],
- "record_count": 1994,
- "last_fetch_utc": "2026-12-30T14:42:42.404361+00:00"
+ "record_count": 2001,
+ "last_fetch_utc": "2026-12-31T14:54:05.948574+00:00"
 }

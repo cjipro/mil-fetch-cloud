@@ -17473,8 +17473,48 @@
    "reviewCreatedVersion": "3.77.0",
    "at": "2026-12-28T15:39:39",
    "userName": "carol mendonca"
+  },
+  {
+   "rating": 5,
+   "content": "Easy to use.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-30T08:24:41",
+   "userName": "Jackie Tilbury"
+  },
+  {
+   "rating": 3,
+   "content": "A reliable app with one exception - Balance Forecast is nearly always wrong/inaccurate. Pending direct debits seem to confuse the calculation, as a result, false predictions of current account balance are reported.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-30T07:33:36",
+   "userName": "Neil E"
+  },
+  {
+   "rating": 1,
+   "content": "first page after download doesn't make sense and doesn't allow one to continue. One of the many reasons that I closed my account",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-29T23:24:22",
+   "userName": "Mike"
+  },
+  {
+   "rating": 5,
+   "content": "it does the job and easy enough to use.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-29T16:53:05",
+   "userName": "colin reading"
+  },
+  {
+   "rating": 5,
+   "content": "very helpcull and patient on the pbone",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-29T15:55:03",
+   "userName": "Jackie Howells"
   }
  ],
- "record_count": 2184,
- "last_fetch_utc": "2026-12-30T14:42:37.021490+00:00"
+ "record_count": 2189,
+ "last_fetch_utc": "2026-12-31T14:54:03.882376+00:00"
 }

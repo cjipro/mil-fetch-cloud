@@ -17505,8 +17505,48 @@
    "reviewCreatedVersion": "07.73.0000.49626.0",
    "at": "2026-12-28T15:29:22",
    "userName": "frank uden"
+  },
+  {
+   "rating": 5,
+   "content": "great bank help is always at hand",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-30T14:10:22",
+   "userName": "kim wilkinson"
+  },
+  {
+   "rating": 1,
+   "content": "whenever I try to navigate back using either the back button for example, the app logs me out. this process makes simple tasks ridiculously long winded",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-30T11:13:23",
+   "userName": "Ezeefisch"
+  },
+  {
+   "rating": 1,
+   "content": "not working correctly",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-29T21:53:56",
+   "userName": "Cliff Edwards"
+  },
+  {
+   "rating": 5,
+   "content": "super",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-29T18:38:13",
+   "userName": "Zhivko"
+  },
+  {
+   "rating": 5,
+   "content": "Good app. Very easy to navigate.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "07.73.0000.49626.0",
+   "at": "2026-12-29T16:12:17",
+   "userName": "Johnny \u201cJohnny Mc\u201d Mckinstry"
   }
  ],
- "record_count": 2188,
- "last_fetch_utc": "2026-12-30T14:42:27.761986+00:00"
+ "record_count": 2193,
+ "last_fetch_utc": "2026-12-31T14:54:01.230095+00:00"
 }
