@@ -17513,8 +17513,56 @@
    "reviewCreatedVersion": "3.77.0",
    "at": "2026-12-29T15:55:03",
    "userName": "Jackie Howells"
+  },
+  {
+   "rating": 5,
+   "content": "good",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-31T14:50:29",
+   "userName": "Sashi Yadav"
+  },
+  {
+   "rating": 4,
+   "content": "Ok",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-31T12:11:17",
+   "userName": "Glenn Moodley"
+  },
+  {
+   "rating": 1,
+   "content": "Terrible App snooping on your phone at what apps you have installed and where you got them from. Keeps saying that it can't start because I have a notification app installed and I must install it from Google Play Store, it is from Google play. it's like my car telling me I can't drive it because I have non oem tyres",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-31T11:55:29",
+   "userName": "John Langham-Service"
+  },
+  {
+   "rating": 1,
+   "content": "Dissatisfied Customer - 1) Get rid of Answerphone Annie I want to speak to a HUMAN BEING - NOT answerphone !! 2) Savings Rates are not Competitive Can get 8% for Regular Saver with Santander. 3) Despite Never going into Debit and having a Credit balance of \u00a3 23,500 and RETIRED - Refused Debit Card !!!",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-31T11:21:51",
+   "userName": "Richard Last"
+  },
+  {
+   "rating": 5,
+   "content": "please send the new debit card",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-31T09:28:38",
+   "userName": "Rathish Kumar"
+  },
+  {
+   "rating": 1,
+   "content": "The app does not open claiming that the Macrodroid app wasn't installed from the play store. BUT IT WAS INSTALLED FROM THE PLAY STORE. This is an appalling and flawed check. When are you going to remove it? Beggars belief that an app so poorly coded hasn't been tested BEFORE release. Needless to say I have closed nearly all my HSBC bank accounts due to the flawed app. I WOULD ADVISE AGAINST OPENING AN HSBC ACCOUNT.",
+   "thumbsUpCount": 1,
+   "reviewCreatedVersion": "3.77.0",
+   "at": "2026-12-30T22:57:29",
+   "userName": "Dennis Jaques"
   }
  ],
- "record_count": 2189,
- "last_fetch_utc": "2026-12-31T14:54:03.882376+00:00"
+ "record_count": 2195,
+ "last_fetch_utc": "2027-01-01T15:23:19.326023+00:00"
 }
