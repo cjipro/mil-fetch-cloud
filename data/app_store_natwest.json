@@ -13969,8 +13969,48 @@
    "version": "7.73.1",
    "date": "2026-12-30T07:48:44-07:00",
    "author": "shakey1950"
+  },
+  {
+   "rating": 2,
+   "title": "Direct debit",
+   "review": "Why cant we set one up using the App?",
+   "version": "7.73.1",
+   "date": "2027-01-01T01:18:31-07:00",
+   "author": "Femi Olasehinde"
+  },
+  {
+   "rating": 5,
+   "title": "Excellent app",
+   "review": "Secured, fast and reliable",
+   "version": "7.73.1",
+   "date": "2026-12-31T12:55:23-07:00",
+   "author": "B. David C"
+  },
+  {
+   "rating": 2,
+   "title": "Unhappy",
+   "review": "At one point you are saying I paid a payment and on another you\u2019re saying I owe a payment. I have now made a payment, but I am still not clear about the situation. A phone call would be much appreciated.",
+   "version": "7.73.1",
+   "date": "2026-12-31T08:44:57-07:00",
+   "author": "Hola(;)"
+  },
+  {
+   "rating": 3,
+   "title": "Credit card statement",
+   "review": "When in summary card dashboard to pay off I want to see what interest has been charged rather than just a total",
+   "version": "7.73.1",
+   "date": "2026-12-31T04:50:08-07:00",
+   "author": "the swiftnick"
+  },
+  {
+   "rating": 5,
+   "title": "My opinion",
+   "review": "Very convenient and easy",
+   "version": "7.73.1",
+   "date": "2026-12-30T21:33:35-07:00",
+   "author": "rasbingy"
   }
  ],
- "record_count": 1746,
- "last_fetch_utc": "2027-01-01T15:23:14.298511+00:00"
+ "record_count": 1751,
+ "last_fetch_utc": "2027-01-02T14:02:44.056823+00:00"
 }

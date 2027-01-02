@@ -32577,8 +32577,56 @@
    "reviewCreatedVersion": "8.31.1",
    "at": "2026-12-30T16:07:48",
    "userName": "Adrian"
+  },
+  {
+   "rating": 1,
+   "content": "It opened just the first time after you installed it, when you tried to open it again - it is not working.... After many times of force stopping, reinstalling I just gave up...",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": null,
+   "at": "2027-01-01T13:51:36",
+   "userName": "Annabelle Adam"
+  },
+  {
+   "rating": 3,
+   "content": "have used the Barclays app for years, but since an update a few months ago (with that stupid square loading icon) it is unusable quite often. it is the slowest of all my banking apps, quite often I have to try multiple times to log in as I keep getting error messages and codes. Then if and when you're in, it takes way longer than any other banking app, including the previous version of it, to load current balances, which the previous version didn't, so you can no longer do a quick peek!",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2027-01-01T13:26:13",
+   "userName": "emma humphreys"
+  },
+  {
+   "rating": 5,
+   "content": "A very good bank.",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2027-01-01T09:59:20",
+   "userName": "Anthony Findlay"
+  },
+  {
+   "rating": 3,
+   "content": "difficult to find things",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2027-01-01T09:30:08",
+   "userName": "grandad47"
+  },
+  {
+   "rating": 5,
+   "content": "brilliant service",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2027-01-01T00:06:29",
+   "userName": "Odeanne Walkerr"
+  },
+  {
+   "rating": 5,
+   "content": "Best UK bank ever",
+   "thumbsUpCount": 0,
+   "reviewCreatedVersion": "8.31.1",
+   "at": "2026-12-31T17:07:21",
+   "userName": "Damian 666"
   }
  ],
- "record_count": 4072,
- "last_fetch_utc": "2027-01-01T15:23:25.596992+00:00"
+ "record_count": 4078,
+ "last_fetch_utc": "2027-01-02T14:02:53.321298+00:00"
 }
